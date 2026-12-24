@@ -5,7 +5,8 @@
 import type { MouseEvent } from "react";
 import "./HeaderPart.css";
 
-export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void }) {
+export function HeaderPart({ onNavigate, current }: { onNavigate?: (path: string) => void; current?: string }) {
+  const isActive = (path: string) => (current === path ? "page" : undefined);
   const goTo = (path: string) => (event: MouseEvent) => {
     if (!onNavigate) return;
     event.preventDefault();
@@ -17,13 +18,13 @@ export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void
         <div className="ds-bar wt-head-bar">
           <a href="/" className="wt-brand" data-goto="home" onClick={goTo("/")}>Generate a simple daily</a>
           <nav className="wt-nav" aria-label="Pages">
-            <a href="/" data-goto="home" onClick={goTo("/")}>Home</a>
+            <a href="/" data-goto="home" aria-current={isActive("/")} onClick={goTo("/")}>Home</a>
             {" "}
-            <a href="/week-ahead" data-goto="week-ahead" onClick={goTo("/week-ahead")}>Week ahead</a>
+            <a href="/week-ahead" data-goto="week-ahead" aria-current={isActive("/week-ahead")} onClick={goTo("/week-ahead")}>Week ahead</a>
             {" "}
-            <a href="/about" data-goto="about" onClick={goTo("/about")}>About Dhaka's weather</a>
+            <a href="/about" data-goto="about" aria-current={isActive("/about")} onClick={goTo("/about")}>About Dhaka's weather</a>
             {" "}
-            <a href="/contact" data-goto="contact" onClick={goTo("/contact")}>Contact</a>
+            <a href="/contact" data-goto="contact" aria-current={isActive("/contact")} onClick={goTo("/contact")}>Contact</a>
           </nav>
           <span className="ds-spacer" />
           <details className="ds-menu ds-only-narrow">
@@ -33,13 +34,13 @@ export function HeaderPart({ onNavigate }: { onNavigate?: (path: string) => void
               </svg>
             </summary>
             <div className="ds-menu-list">
-              <a href="/" data-goto="home" onClick={goTo("/")}>Home</a>
+              <a href="/" data-goto="home" aria-current={isActive("/")} onClick={goTo("/")}>Home</a>
               {" "}
-              <a href="/week-ahead" data-goto="week-ahead" onClick={goTo("/week-ahead")}>Week ahead</a>
+              <a href="/week-ahead" data-goto="week-ahead" aria-current={isActive("/week-ahead")} onClick={goTo("/week-ahead")}>Week ahead</a>
               {" "}
-              <a href="/about" data-goto="about" onClick={goTo("/about")}>About Dhaka's weather</a>
+              <a href="/about" data-goto="about" aria-current={isActive("/about")} onClick={goTo("/about")}>About Dhaka's weather</a>
               {" "}
-              <a href="/contact" data-goto="contact" onClick={goTo("/contact")}>Contact</a>
+              <a href="/contact" data-goto="contact" aria-current={isActive("/contact")} onClick={goTo("/contact")}>Contact</a>
               <div className="ds-theme-switch" role="group" aria-label="Colour mode">
                 <button className="ds-active" aria-label="Light">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75">

@@ -4,3 +4,7 @@
 {"type":"check_verified","check":"WT-01 AC2","by":"ran","how":"studio-check clicked Week ahead in the top menu and saw the Week ahead page"}
 {"type":"step_done","step":"T01"}
 {"type":"feature_started","feature":"WT-02"}
+{"type":"check_verified","check":"WT-02 AC1","by":"ran","how":"studio-check on /week-ahead saw five .wk-row in order, each with day name, 33 °C / 26 °C and a weather line"}
+{"type":"check_verified","check":"WT-02 AC2","by":"ran","how":"studio-check clicked Home on the Week ahead page and saw today's headline again"}
+{"type":"step_done","step":"T02"}
+{"type":"feature_started","feature":"WT-03"}
