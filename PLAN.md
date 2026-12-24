@@ -5,4 +5,4 @@
 - [x] Week ahead page with five days (WT-02)
 - [x] About Dhaka's weather seasons page (WT-03)
 - [x] Contact page and message form (WT-04)
-- [ ] Check and build app
+- [x] Check and build app

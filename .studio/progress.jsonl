@@ -16,3 +16,6 @@
 {"type":"check_verified","check":"WT-04 AC2","by":"ran","how":"studio-check clicked Send message with fields empty and saw Add your name, your email and a message before sending.; no mailto navigation"}
 {"type":"check_verified","check":"WT-04 AC3","by":"ran","how":"studio-check typed dhaka into Your email, clicked Send message and saw That email doesn't look right. Check it and try again."}
 {"type":"step_done","step":"T04"}
+{"type":"assumption","feature":"WT-04","text":"The plan says the contact address is chosen by the owner but gave none, so the site uses hello@dhakaweather.com on the Contact page and footer until the owner supplies the real one."}
+{"type":"needs_you","step":"T04","question":"Which email address should messages from the Contact form go to?","options":["hello@dhakaweather.com (the placeholder used now)","A different address I will give you"],"chose":"hello@dhakaweather.com","why":"The plan says the address is yours to pick and none was given."}
+{"type":"check_verified","check":"check and build app","by":"ran","how":"npm run build passed clean; final studio-check across Home, Week ahead, About and Contact printed 8 PASS with no page errors"}
