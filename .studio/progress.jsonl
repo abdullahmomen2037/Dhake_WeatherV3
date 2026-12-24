@@ -8,3 +8,6 @@
 {"type":"check_verified","check":"WT-02 AC2","by":"ran","how":"studio-check clicked Home on the Week ahead page and saw today's headline again"}
 {"type":"step_done","step":"T02"}
 {"type":"feature_started","feature":"WT-03"}
+{"type":"check_verified","check":"WT-03 AC1","by":"ran","how":"studio-check on /about saw three .ab-season sections: hot season March to May, monsoon June to September, cooler months November to February, each with advice"}
+{"type":"check_verified","check":"WT-03 AC2","by":"ran","how":"studio-check clicked Contact on the About page and reached the Contact page"}
+{"type":"step_done","step":"T03"}

@@ -1,0 +1,57 @@
+.studio-screen-about { display: block; }
+.studio-screen-about .ab-head { padding-bottom: 0; }
+.studio-screen-about .ab-title { margin: calc(10px * var(--space-scale, 1)) 0 0; max-width: 18em; }
+.studio-screen-about .ab-opening {
+  font-family: var(--font-sans);
+  font-size: 19px;
+  line-height: 1.6;
+  margin: calc(16px * var(--space-scale, 1)) 0 calc(24px * var(--space-scale, 1));
+  max-width: 40em;
+}
+.studio-screen-about .ab-rule { border-top: 1px solid hsl(var(--foreground)); }
+.studio-screen-about .ab-seasons { max-width: 64em; }
+.studio-screen-about .ab-season {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: calc(24px * var(--space-scale, 1));
+  padding: calc(28px * var(--space-scale, 1)) 0;
+  border-bottom: 1px solid hsl(var(--border));
+}
+.studio-screen-about .ab-season-name {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 22px;
+  letter-spacing: -0.01em;
+  margin: 0 0 calc(4px * var(--space-scale, 1));
+  color: hsl(var(--foreground));
+}
+.studio-screen-about .ab-season-body p {
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.65;
+  margin: 0 0 calc(16px * var(--space-scale, 1));
+  max-width: 42em;
+}
+.studio-screen-about .ab-advice {
+  border-left: 2px solid hsl(var(--primary));
+  padding-left: calc(16px * var(--space-scale, 1));
+  color: hsl(var(--foreground));
+}
+.studio-screen-about .ab-advice-label {
+  display: block;
+  margin-bottom: calc(4px * var(--space-scale, 1));
+  color: hsl(var(--primary-text));
+}
+.studio-screen-about .ab-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: calc(16px * var(--space-scale, 1));
+  margin-top: calc(40px * var(--space-scale, 1));
+  padding-top: calc(24px * var(--space-scale, 1));
+  border-top: 1px solid hsl(var(--foreground));
+}
+.studio-screen-about .ab-contact p { margin: 0; font-size: 16px; }
+@media (max-width: 720px) {
+  .studio-screen-about .ab-season { grid-template-columns: 1fr; gap: calc(12px * var(--space-scale, 1)); }
+}
