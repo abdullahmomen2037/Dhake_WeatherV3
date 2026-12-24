@@ -1,0 +1,99 @@
+/* Ported by Studio from the agreed design .studio/designs/screens/home.html: its own CSS, as drawn, applied only inside
+   this screen. Change nothing here; the build flattens the wrapper for every browser. */
+:where(.studio-screen-home) {
+  /* ---------- masthead ---------- */
+  .hm-masthead { padding-top: calc(24px * var(--space-scale, 1)); padding-bottom: 0; }
+  .hm-mast-row { display: flex; align-items: center; justify-content: center; position: relative; gap: calc(16px * var(--space-scale, 1)); padding: calc(8px * var(--space-scale, 1)) 0 calc(16px * var(--space-scale, 1)); }
+  .hm-mast-brand { font-family: var(--font-heading); font-size: clamp(30px, 5vw, 46px); line-height: 1.05; letter-spacing: -0.02em; color: hsl(var(--foreground)); text-decoration: none; text-align: center; }
+  .hm-mast-brand em { font-style: italic; color: hsl(var(--primary-text)); }
+  .hm-switches { position: absolute; right: 0; top: 50%; transform: translateY(-50%); }
+  .hm-double-rule { border-top: 1px solid hsl(var(--foreground)); border-bottom: 1px solid hsl(var(--foreground)); height: 4px; }
+  .hm-nav { display: flex; justify-content: center; gap: calc(32px * var(--space-scale, 1)); padding: calc(16px * var(--space-scale, 1)) 0; font-variant: small-caps; letter-spacing: 0.12em; font-size: 14px; flex-wrap: wrap; }
+  .hm-nav a { color: hsl(var(--muted-foreground)); text-decoration: none; padding: 12px 4px; min-height: 40px; display: inline-flex; align-items: center; border-bottom: 1px solid transparent; }
+  .hm-nav a:hover { border-bottom-color: hsl(var(--foreground)); color: hsl(var(--foreground)); }
+  .hm-nav a[aria-current] { color: hsl(var(--foreground)); border-bottom-color: hsl(var(--primary)); }
+
+  /* ---------- body grid: 12 cols, hanging labels ---------- */
+  .hm-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: calc(24px * var(--space-scale, 1)); }
+  .hm-hang { grid-column: 1 / span 2; }
+  .hm-main { grid-column: 4 / span 8; }
+
+  /* ---------- rubric line ---------- */
+  .hm-rubric { display: flex; flex-wrap: wrap; align-items: baseline; gap: calc(8px * var(--space-scale, 1)) calc(16px * var(--space-scale, 1)); padding: calc(24px * var(--space-scale, 1)) 0 calc(16px * var(--space-scale, 1)); border-bottom: 1px solid hsl(var(--border)); }
+  .hm-issue { font-family: var(--font-heading); font-size: 13px; font-style: italic; color: hsl(var(--primary-text)); letter-spacing: 0.02em; }
+  .hm-rubric .ds-label-caps { color: hsl(var(--muted-foreground)); }
+
+  /* ---------- headline + lead, two columns ---------- */
+  .hm-headline { font-family: var(--font-heading); font-weight: 500; font-size: clamp(32px, 5.2vw, 54px); line-height: 1.08; letter-spacing: -0.02em; margin: calc(24px * var(--space-scale, 1)) 0 0; color: hsl(var(--foreground)); }
+  .hm-headline::first-letter { font-size: 1.02em; color: hsl(var(--primary-text)); }
+  .hm-two { display: grid; grid-template-columns: 1fr 1fr; column-gap: calc(32px * var(--space-scale, 1)); margin-top: calc(24px * var(--space-scale, 1)); }
+  .hm-two > div + div { border-left: 1px solid hsl(var(--border)); padding-left: calc(32px * var(--space-scale, 1)); }
+  .hm-dropcap { font-family: var(--font-sans); font-size: 18px; line-height: 1.6; color: hsl(var(--foreground)); }
+  .hm-dropcap::first-letter { font-family: var(--font-heading); float: left; font-size: 3.6em; line-height: 0.86; padding: 6px 8px 0 0; color: hsl(var(--primary-text)); font-weight: 500; }
+  .hm-two p { margin: 0 0 calc(16px * var(--space-scale, 1)); }
+
+  /* ---------- figures row ---------- */
+  .hm-figures { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: calc(16px * var(--space-scale, 1)); border-top: 1px solid hsl(var(--border)); border-bottom: 1px solid hsl(var(--border)); padding: calc(24px * var(--space-scale, 1)) 0; margin-top: calc(32px * var(--space-scale, 1)); }
+  .hm-fig { display: flex; flex-direction: column; gap: calc(4px * var(--space-scale, 1)); }
+  .hm-fig .ds-label-caps { color: hsl(var(--muted-foreground)); }
+  .hm-fig-val { font-family: var(--font-heading); font-size: clamp(30px, 3.6vw, 42px); line-height: 1; letter-spacing: -0.02em; font-variant-numeric: lining-nums tabular-nums; color: hsl(var(--foreground)); }
+  .hm-fig-unit { font-family: var(--font-sans); font-size: 15px; color: hsl(var(--muted-foreground)); letter-spacing: 0; }
+  .hm-fig-rain { color: hsl(var(--primary-text)); }
+
+  /* ---------- section blocks ---------- */
+  .hm-section { padding-top: calc(48px * var(--space-scale, 1)); }
+  .hm-rule { border-top: 1px solid hsl(var(--foreground)); margin-bottom: calc(24px * var(--space-scale, 1)); }
+  .hm-hang .ds-label-caps { color: hsl(var(--primary-text)); }
+  .hm-hang-label { font-variant: small-caps; letter-spacing: 0.1em; font-size: 13px; color: hsl(var(--muted-foreground)); display: block; }
+  .hm-advice { font-family: var(--font-sans); font-size: 19px; line-height: 1.6; margin: calc(12px * var(--space-scale, 1)) 0 0; max-width: 36em; }
+  .hm-advice + .hm-advice { margin-top: calc(16px * var(--space-scale, 1)); }
+
+  /* ---------- plate (ink line illustration) ---------- */
+  .hm-plate { border: 1px solid hsl(var(--border)); background: hsl(var(--muted)); padding: calc(24px * var(--space-scale, 1)); display: flex; flex-direction: column; align-items: center; gap: calc(8px * var(--space-scale, 1)); color: hsl(var(--foreground)); }
+  .hm-plate svg { width: 100%; max-width: 220px; height: auto; display: block; }
+  .hm-plate figcaption { font-family: var(--font-sans); font-size: 13px; font-style: italic; color: hsl(var(--muted-foreground)); text-align: center; }
+
+  /* ---------- week teaser ---------- */
+  .hm-week { border-top: 1px solid hsl(var(--border)); }
+  .hm-week-row { display: grid; grid-template-columns: 92px 1fr auto; gap: calc(16px * var(--space-scale, 1)); align-items: baseline; padding: calc(12px * var(--space-scale, 1)) 0; border-bottom: 1px solid hsl(var(--border)); }
+  .hm-week-day { font-family: var(--font-heading); font-size: 17px; letter-spacing: -0.01em; }
+  .hm-week-day small { display: block; font-variant: small-caps; letter-spacing: 0.1em; font-size: 12px; color: hsl(var(--muted-foreground)); font-family: var(--font-sans); }
+  .hm-week-words { font-size: 16px; line-height: 1.5; color: hsl(var(--foreground)); }
+  .hm-week-temp { font-family: var(--font-heading); font-size: 17px; font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; }
+  .hm-week-temp span { color: hsl(var(--muted-foreground)); }
+  .hm-more { display: inline-flex; align-items: center; gap: calc(8px * var(--space-scale, 1)); margin-top: calc(16px * var(--space-scale, 1)); min-height: 40px; font-variant: small-caps; letter-spacing: 0.1em; font-size: 15px; color: hsl(var(--primary-text)); text-decoration: none; border-bottom: 1px solid hsl(var(--primary-text)); }
+
+  /* ---------- aside link card ---------- */
+  .hm-aside { border-top: 2px solid hsl(var(--foreground)); padding-top: calc(16px * var(--space-scale, 1)); }
+  .hm-aside h2 { font-size: 20px; margin: 0 0 calc(8px * var(--space-scale, 1)); }
+  .hm-aside p { font-family: var(--font-sans); font-size: 15px; line-height: 1.6; color: hsl(var(--muted-foreground)); margin: 0 0 calc(12px * var(--space-scale, 1)); }
+  .hm-aside a { display: inline-flex; min-height: 40px; align-items: center; color: hsl(var(--primary-text)); text-decoration: none; border-bottom: 1px solid hsl(var(--primary-text)); font-variant: small-caps; letter-spacing: 0.08em; }
+  .hm-note { font-family: var(--font-sans); font-size: 13px; font-style: italic; color: hsl(var(--muted-foreground)); margin-top: calc(8px * var(--space-scale, 1)); }
+
+  /* ---------- closing ---------- */
+  .hm-closing { border-top: 1px solid hsl(var(--foreground)); margin-top: calc(64px * var(--space-scale, 1)); padding: calc(48px * var(--space-scale, 1)) 0 calc(48px * var(--space-scale, 1)); }
+  .hm-closing h2 { font-family: var(--font-heading); font-weight: 500; font-size: clamp(26px, 3.4vw, 36px); letter-spacing: -0.02em; line-height: 1.15; margin: 0; max-width: 20em; }
+  .hm-closing p { font-family: var(--font-sans); font-size: 17px; line-height: 1.6; color: hsl(var(--muted-foreground)); margin: calc(12px * var(--space-scale, 1)) 0 calc(24px * var(--space-scale, 1)); max-width: 34em; }
+  .hm-btn-row { display: flex; flex-wrap: wrap; gap: calc(16px * var(--space-scale, 1)); }
+  .hm-btn-row .ds-btn { min-height: 44px; }
+
+  /* ---------- footer comes from part ---------- */
+  .hm-foot { padding-top: calc(32px * var(--space-scale, 1)); }
+
+  /* ---------- responsive ---------- */
+  @media (max-width: 900px) {
+    .hm-grid { grid-template-columns: 1fr; }
+    .hm-hang, .hm-main { grid-column: 1 / -1; }
+    .hm-hang { margin-bottom: calc(8px * var(--space-scale, 1)); }
+    .hm-two { grid-template-columns: 1fr; }
+    .hm-two > div + div { border-left: 0; padding-left: 0; border-top: 1px solid hsl(var(--border)); padding-top: calc(16px * var(--space-scale, 1)); margin-top: calc(16px * var(--space-scale, 1)); }
+    .hm-figures { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(24px * var(--space-scale, 1)) calc(16px * var(--space-scale, 1)); }
+    .hm-switches { position: static; transform: none; margin-top: calc(8px * var(--space-scale, 1)); }
+    .hm-mast-row { flex-direction: column; }
+  }
+  @media (max-width: 560px) {
+    .hm-nav { gap: calc(8px * var(--space-scale, 1)) calc(20px * var(--space-scale, 1)); }
+    .hm-week-row { grid-template-columns: 76px 1fr; }
+    .hm-week-temp { grid-column: 2; text-align: left; }
+  }
+}

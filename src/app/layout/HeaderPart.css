@@ -1,0 +1,22 @@
+/* Ported by Studio from the agreed design .studio/designs/parts/header.html: its own CSS, as drawn, applied only inside
+   this shared part. Change nothing here; the build flattens the wrapper for every browser. */
+:where(.studio-part-header) {
+    .wt-head { display: block; border-bottom: 1px solid hsl(var(--border)); background: hsl(var(--background)); }
+    .wt-head-bar { display: flex; align-items: center; gap: calc(16px * var(--space-scale, 1)); padding-top: calc(12px * var(--space-scale, 1)); padding-bottom: calc(12px * var(--space-scale, 1)); }
+    .wt-masthead { flex: 1 1 auto; display: flex; flex-direction: column; align-items: center; gap: calc(8px * var(--space-scale, 1)); min-width: 0; }
+    .wt-brand { font-family: var(--font-heading); font-size: clamp(22px, 2.4vw, 28px); letter-spacing: -0.015em; line-height: 1.1; color: hsl(var(--foreground)); text-decoration: none; text-align: center; white-space: nowrap; }
+    .wt-brand:hover { color: hsl(var(--primary-text)); }
+    .wt-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 calc(20px * var(--space-scale, 1)); row-gap: calc(4px * var(--space-scale, 1)); }
+    .wt-nav a { font-family: var(--font-heading); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: hsl(var(--muted-foreground)); text-decoration: none; padding-bottom: 2px; border-bottom: 1px solid transparent; white-space: nowrap; }
+    .wt-nav a:hover { color: hsl(var(--foreground)); border-bottom-color: hsl(var(--foreground)); }
+    .wt-nav a[aria-current="page"] { color: hsl(var(--primary-text)); border-bottom-color: hsl(var(--primary)); }
+    .wt-rule { border: 0; border-top: 1px solid hsl(var(--border)); margin: 0 0 3px; }
+    .wt-rule-thin { border: 0; border-top: 1px solid hsl(var(--border)); margin: 0; }
+    .wt-head-foot { display: flex; align-items: center; justify-content: flex-end; gap: calc(12px * var(--space-scale, 1)); padding-top: calc(8px * var(--space-scale, 1)); padding-bottom: calc(8px * var(--space-scale, 1)); border-top: 1px solid hsl(var(--border)); }
+    @media (max-width: 860px) {
+      .wt-masthead { align-items: flex-start; }
+      .wt-brand { white-space: normal; text-align: left; }
+      .wt-nav { display: none; }
+      .wt-head-bar { gap: calc(12px * var(--space-scale, 1)); }
+    }
+}
