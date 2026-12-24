@@ -5,6 +5,7 @@ import { FooterPart } from "./app/layout/FooterPart";
 import { HomeScreen } from "./features/home/HomeScreen";
 import { WeekAheadScreen } from "./features/week-ahead/WeekAheadScreen";
 import { AboutScreen } from "./features/about/AboutScreen";
+import { ContactScreen } from "./features/contact/ContactScreen";
 import { useThemeSwitch } from "./app/theme";
 
 export default function App() {
@@ -26,6 +27,7 @@ export default function App() {
           <Route path="/" element={<HomeScreen onNavigate={onNavigate} />} />
           <Route path="/week-ahead" element={<WeekAheadScreen onNavigate={onNavigate} />} />
           <Route path="/about" element={<AboutScreen onNavigate={onNavigate} />} />
+          <Route path="/contact" element={<ContactScreen />} />
         </Routes>
       </main>
       <FooterPart onNavigate={onNavigate} />

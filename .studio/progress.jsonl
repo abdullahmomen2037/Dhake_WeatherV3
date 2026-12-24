@@ -11,3 +11,8 @@
 {"type":"check_verified","check":"WT-03 AC1","by":"ran","how":"studio-check on /about saw three .ab-season sections: hot season March to May, monsoon June to September, cooler months November to February, each with advice"}
 {"type":"check_verified","check":"WT-03 AC2","by":"ran","how":"studio-check clicked Contact on the About page and reached the Contact page"}
 {"type":"step_done","step":"T03"}
+{"type":"feature_started","feature":"WT-04"}
+{"type":"check_verified","check":"WT-04 AC1","by":"ran","how":"studio-check filled all three fields, clicked Send message, saw the confirmation; page navigated to mailto:hello@dhakaweather.com with the drafted message"}
+{"type":"check_verified","check":"WT-04 AC2","by":"ran","how":"studio-check clicked Send message with fields empty and saw Add your name, your email and a message before sending.; no mailto navigation"}
+{"type":"check_verified","check":"WT-04 AC3","by":"ran","how":"studio-check typed dhaka into Your email, clicked Send message and saw That email doesn't look right. Check it and try again."}
+{"type":"step_done","step":"T04"}
