@@ -1,0 +1,30 @@
+import { useCallback, useEffect } from "react";
+import { Route, Routes, useLocation, useNavigate } from "react-router-dom";
+import { HeaderPart } from "./app/layout/HeaderPart";
+import { FooterPart } from "./app/layout/FooterPart";
+import { HomeScreen } from "./features/home/HomeScreen";
+import { useThemeSwitch } from "./app/theme";
+
+export default function App() {
+  const navigate = useNavigate();
+  const location = useLocation();
+  const onNavigate = useCallback((path: string) => navigate(path), [navigate]);
+
+  useThemeSwitch(location.pathname);
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [location.pathname]);
+
+  return (
+    <div className="app-shell">
+      <HeaderPart onNavigate={onNavigate} />
+      <main>
+        <Routes>
+          <Route path="/" element={<HomeScreen onNavigate={onNavigate} />} />
+        </Routes>
+      </main>
+      <FooterPart onNavigate={onNavigate} />
+    </div>
+  );
+}

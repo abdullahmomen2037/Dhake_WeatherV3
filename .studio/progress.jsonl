@@ -1,0 +1,6 @@
+{"type":"step_started","step":"T01"}
+{"type":"feature_started","feature":"WT-01"}
+{"type":"check_verified","check":"WT-01 AC1","by":"ran","how":"studio-check on / printed PASS for the day/date headline, 34, °C, Rain chance, Humidity and What to plan for"}
+{"type":"check_verified","check":"WT-01 AC2","by":"ran","how":"studio-check clicked Week ahead in the top menu and saw the Week ahead page"}
+{"type":"step_done","step":"T01"}
+{"type":"feature_started","feature":"WT-02"}

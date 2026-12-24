@@ -1,0 +1,58 @@
+{
+  "plan": 1,
+  "screens": [
+    {
+      "key": "home",
+      "name": "Home",
+      "route": "/",
+      "purpose": "Signed-out visitors read today\u0027s Dhaka forecast: the day and date the page was written for, one line of weather, high and low in degrees Celsius, rain chance, humidity, and What to plan for",
+      "features": [
+        "WT-01"
+      ],
+      "parts": [
+        "footer"
+      ],
+      "links": [
+        "week-ahead",
+        "about",
+        "contact"
+      ],
+      "file": "screens/home.html",
+      "changedByThisPlan": true,
+      "situations": [
+        {
+          "name": "empty",
+          "replaces": "the element with data-eid=\u0022content\u0022"
+        },
+        {
+          "name": "error",
+          "replaces": "the element with data-eid=\u0022content\u0022"
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "key": "header",
+      "name": "Header",
+      "route": "",
+      "purpose": "Centred masthead with the site name, a double rule and the four page links Home, Week ahead, About Dhaka\u0027s weather, Contact in small capitals, with the colour-mode switch in its footer line",
+      "features": [],
+      "parts": [],
+      "links": [],
+      "file": "parts/header.html",
+      "changedByThisPlan": true
+    },
+    {
+      "key": "footer",
+      "name": "Footer",
+      "route": "",
+      "purpose": "Site name, the four page links and the site\u0027s contact address, with the colour-mode switch",
+      "features": [],
+      "parts": [],
+      "links": [],
+      "file": "parts/footer.html",
+      "changedByThisPlan": true
+    }
+  ]
+}

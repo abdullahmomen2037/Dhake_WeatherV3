@@ -1,0 +1,3149 @@
+{
+  "version": 1,
+  "target": ".studio/look/258c2428-14e6-49ab-841a-e068b8373c2b/home-0.html",
+  "kind": "file",
+  "situation": null,
+  "startedAt": "2026-12-24T12:30:30.512Z",
+  "views": [
+    {
+      "width": 390,
+      "mode": "light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/258c2428-14e6-49ab-841a-e068b8373c2b/home-0.html",
+      "situation": null,
+      "document": {
+        "width": 390,
+        "height": 3645,
+        "title": "Home",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "text": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "classes": "hm-headline",
+          "eid": "e29",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 458,
+            "width": 358,
+            "height": 105
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Contact",
+          "text": "Contact",
+          "classes": "ds-btn",
+          "eid": "e130",
+          "control": true,
+          "decorative": false,
+          "heading": "The page keeps showing the last day written until the owner…",
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 3149,
+            "width": 80,
+            "height": 44
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 32,
+            "y": 3274,
+            "width": 326,
+            "height": 303
+          },
+          "page": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 277
+          },
+          "left": -16,
+          "right": -16,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 29,
+      "frame": {
+        "header": null,
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Generate a simple daily A short, handwritten forecast for Dhaka, rewritten when…",
+          "classes": "wt-foot",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "The page keeps showing the last day written until the owner…",
+          "part": "footer",
+          "box": {
+            "x": 16,
+            "y": 3273,
+            "width": 358,
+            "height": 372
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Dhaka Weather Home Week ahead About Dhaka's weather Contact Issue no. 142 Writt…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 3645
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "pagehead",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "box": {
+            "x": 16,
+            "y": 458,
+            "width": 358,
+            "height": 105
+          },
+          "content": {
+            "left": 16,
+            "right": 337
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 16,
+            "y": 3273,
+            "width": 358,
+            "height": 372
+          },
+          "content": {
+            "left": 32,
+            "right": 355
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Source Serif 4 Variable",
+        "headingFont": "Fraunces Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Contact",
+            "primary": true,
+            "radius": 0,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Week ahead",
+            "primary": false,
+            "radius": 0,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "footer"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": "Dhaka Weather"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "text": "hello@dhakaweather.example"
+        }
+      ],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "The days after",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "About Dhaka's weather",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Contact",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "The page keeps showing the last day written until the owner asks for an update.",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Contact",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Week ahead",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "hello@dhakaweather.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Dhaka",
+        "Weather",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Issue no. 142",
+        "Written Thursday 12 June",
+        "Dhaka, Bangladesh · 23.81° N, 90.41° E",
+        "Today",
+        "Thursday 12 June: hot and humid, storms by late afternoon",
+        "The figures",
+        "One high, one low, the rain chance and the humidity, as written for this day.",
+        "High",
+        "34",
+        "°C",
+        "Low",
+        "27",
+        "°C",
+        "Rain chance",
+        "70",
+        "%",
+        "Humidity",
+        "82",
+        "%",
+        "What to plan for",
+        "Carry a folding umbrella for the afternoon; storms tend to build after four and pass within the hour. Drink water before you set out, not only when you feel thirsty.",
+        "A storm over the Buriganga, drawn from the day's note.",
+        "Also in this issue",
+        "The days after",
+        "The next five days in Dhaka, written as a short list. A wet week, on the whole.",
+        "Friday",
+        "13 June",
+        "Heavy showers, clearing by evening",
+        "33°",
+        "/ 26°",
+        "Saturday",
+        "14 June",
+        "Overcast, a thunderstorm after lunch",
+        "32°",
+        "/ 26°",
+        "Sunday",
+        "15 June",
+        "Steady rain through the morning",
+        "31°",
+        "/ 25°",
+        "Monday",
+        "16 June",
+        "Hot and hazy, light winds",
+        "35°",
+        "/ 27°",
+        "Tuesday",
+        "17 June",
+        "Cloud building, rain by night",
+        "33°",
+        "/ 26°",
+        "Week ahead",
+        "Elsewhere",
+        "About Dhaka's weather",
+        "Dhaka is hot, wet and never cold for long. Three seasons, what each means for a visitor, and what to carry.",
+        "About Dhaka's weather",
+        "Contact",
+        "A correction to the words above, or a question about the city? Write to the editors and we will read it.",
+        "Contact",
+        "Updated by hand",
+        "The page keeps showing the last day written until the owner asks for an update.",
+        "These words and figures are written into the page, not pulled from a live weather feed. If something looks out of date, tell the editors.",
+        "Contact",
+        "Week ahead",
+        "Generate a simple daily",
+        "A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Questions or a correction:",
+        "hello@dhakaweather.example"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - emphasis: Dhaka\n  - text: Weather\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: Issue no. 142 Written Thursday 12 June Dhaka, Bangladesh · 23.81° N, 90.41° E Today\n  - 'heading \"Thursday 12 June: hot and humid, storms by late afternoon\" [level=1]'\n  - text: The figures\n  - paragraph: One high, one low, the rain chance and the humidity, as written for this day.\n  - text: High 34 °C Low 27 °C Rain chance 70 % Humidity 82 % What to plan for\n  - paragraph: Carry a folding umbrella for the afternoon; storms tend to build after four and pass within the hour. Drink water before you set out, not only when you feel thirsty.\n  - text: A storm over the Buriganga, drawn from the day's note. Also in this issue\n  - heading \"The days after\" [level=2]\n  - paragraph: The next five days in Dhaka, written as a short list. A wet week, on the whole.\n  - text: Friday 13 June Heavy showers, clearing by evening 33° / 26° Saturday 14 June Overcast, a thunderstorm after lunch 32° / 26° Sunday 15 June Steady rain through the morning 31° / 25° Monday 16 June Hot and hazy, light winds 35° / 27° Tuesday 17 June Cloud building, rain by night 33° / 26° Week ahead Elsewhere\n  - heading \"About Dhaka's weather\" [level=2]\n  - paragraph: Dhaka is hot, wet and never cold for long. Three seasons, what each means for a visitor, and what to carry.\n  - text: About Dhaka's weather\n  - heading \"Contact\" [level=2]\n  - paragraph: A correction to the words above, or a question about the city? Write to the editors and we will read it.\n  - text: Contact Updated by hand\n  - heading \"The page keeps showing the last day written until the owner asks for an update.\" [level=2]\n  - paragraph: These words and figures are written into the page, not pulled from a live weather feed. If something looks out of date, tell the editors.\n  - button \"Contact\"\n  - button \"Week ahead\"\n  - paragraph: Generate a simple daily\n  - paragraph: A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: \"Questions or a correction:\"\n  - link \"hello@dhakaweather.example\":\n    - /url: \"#\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w390-light.png",
+      "thumbnail": "thumb-w390-light.webp",
+      "modelImage": "model-w390-light.jpg"
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/258c2428-14e6-49ab-841a-e068b8373c2b/home-0.html",
+      "situation": null,
+      "document": {
+        "width": 390,
+        "height": 3645,
+        "title": "Home",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "text": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "classes": "hm-headline",
+          "eid": "e29",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 458,
+            "width": 358,
+            "height": 105
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Contact",
+          "text": "Contact",
+          "classes": "ds-btn",
+          "eid": "e130",
+          "control": true,
+          "decorative": false,
+          "heading": "The page keeps showing the last day written until the owner…",
+          "part": null,
+          "box": {
+            "x": 16,
+            "y": 3149,
+            "width": 80,
+            "height": 44
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 32,
+            "y": 3274,
+            "width": 326,
+            "height": 303
+          },
+          "page": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 277
+          },
+          "left": -16,
+          "right": -16,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 29,
+      "frame": {
+        "header": null,
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Generate a simple daily A short, handwritten forecast for Dhaka, rewritten when…",
+          "classes": "wt-foot",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "The page keeps showing the last day written until the owner…",
+          "part": "footer",
+          "box": {
+            "x": 16,
+            "y": 3273,
+            "width": 358,
+            "height": 372
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Dhaka Weather Home Week ahead About Dhaka's weather Contact Issue no. 142 Writt…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 3645
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "pagehead",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "box": {
+            "x": 16,
+            "y": 458,
+            "width": 358,
+            "height": 105
+          },
+          "content": {
+            "left": 16,
+            "right": 337
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 16,
+            "y": 3273,
+            "width": 358,
+            "height": 372
+          },
+          "content": {
+            "left": 32,
+            "right": 355
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Source Serif 4 Variable",
+        "headingFont": "Fraunces Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Contact",
+            "primary": true,
+            "radius": 0,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Week ahead",
+            "primary": false,
+            "radius": 0,
+            "background": "#1d1513",
+            "part": null
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "footer"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": "Dhaka Weather"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "text": "hello@dhakaweather.example"
+        }
+      ],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "The days after",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "About Dhaka's weather",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Contact",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "The page keeps showing the last day written until the owner asks for an update.",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Contact",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Week ahead",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "hello@dhakaweather.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Dhaka",
+        "Weather",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Issue no. 142",
+        "Written Thursday 12 June",
+        "Dhaka, Bangladesh · 23.81° N, 90.41° E",
+        "Today",
+        "Thursday 12 June: hot and humid, storms by late afternoon",
+        "The figures",
+        "One high, one low, the rain chance and the humidity, as written for this day.",
+        "High",
+        "34",
+        "°C",
+        "Low",
+        "27",
+        "°C",
+        "Rain chance",
+        "70",
+        "%",
+        "Humidity",
+        "82",
+        "%",
+        "What to plan for",
+        "Carry a folding umbrella for the afternoon; storms tend to build after four and pass within the hour. Drink water before you set out, not only when you feel thirsty.",
+        "A storm over the Buriganga, drawn from the day's note.",
+        "Also in this issue",
+        "The days after",
+        "The next five days in Dhaka, written as a short list. A wet week, on the whole.",
+        "Friday",
+        "13 June",
+        "Heavy showers, clearing by evening",
+        "33°",
+        "/ 26°",
+        "Saturday",
+        "14 June",
+        "Overcast, a thunderstorm after lunch",
+        "32°",
+        "/ 26°",
+        "Sunday",
+        "15 June",
+        "Steady rain through the morning",
+        "31°",
+        "/ 25°",
+        "Monday",
+        "16 June",
+        "Hot and hazy, light winds",
+        "35°",
+        "/ 27°",
+        "Tuesday",
+        "17 June",
+        "Cloud building, rain by night",
+        "33°",
+        "/ 26°",
+        "Week ahead",
+        "Elsewhere",
+        "About Dhaka's weather",
+        "Dhaka is hot, wet and never cold for long. Three seasons, what each means for a visitor, and what to carry.",
+        "About Dhaka's weather",
+        "Contact",
+        "A correction to the words above, or a question about the city? Write to the editors and we will read it.",
+        "Contact",
+        "Updated by hand",
+        "The page keeps showing the last day written until the owner asks for an update.",
+        "These words and figures are written into the page, not pulled from a live weather feed. If something looks out of date, tell the editors.",
+        "Contact",
+        "Week ahead",
+        "Generate a simple daily",
+        "A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Questions or a correction:",
+        "hello@dhakaweather.example"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - emphasis: Dhaka\n  - text: Weather\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: Issue no. 142 Written Thursday 12 June Dhaka, Bangladesh · 23.81° N, 90.41° E Today\n  - 'heading \"Thursday 12 June: hot and humid, storms by late afternoon\" [level=1]'\n  - text: The figures\n  - paragraph: One high, one low, the rain chance and the humidity, as written for this day.\n  - text: High 34 °C Low 27 °C Rain chance 70 % Humidity 82 % What to plan for\n  - paragraph: Carry a folding umbrella for the afternoon; storms tend to build after four and pass within the hour. Drink water before you set out, not only when you feel thirsty.\n  - text: A storm over the Buriganga, drawn from the day's note. Also in this issue\n  - heading \"The days after\" [level=2]\n  - paragraph: The next five days in Dhaka, written as a short list. A wet week, on the whole.\n  - text: Friday 13 June Heavy showers, clearing by evening 33° / 26° Saturday 14 June Overcast, a thunderstorm after lunch 32° / 26° Sunday 15 June Steady rain through the morning 31° / 25° Monday 16 June Hot and hazy, light winds 35° / 27° Tuesday 17 June Cloud building, rain by night 33° / 26° Week ahead Elsewhere\n  - heading \"About Dhaka's weather\" [level=2]\n  - paragraph: Dhaka is hot, wet and never cold for long. Three seasons, what each means for a visitor, and what to carry.\n  - text: About Dhaka's weather\n  - heading \"Contact\" [level=2]\n  - paragraph: A correction to the words above, or a question about the city? Write to the editors and we will read it.\n  - text: Contact Updated by hand\n  - heading \"The page keeps showing the last day written until the owner asks for an update.\" [level=2]\n  - paragraph: These words and figures are written into the page, not pulled from a live weather feed. If something looks out of date, tell the editors.\n  - button \"Contact\"\n  - button \"Week ahead\"\n  - paragraph: Generate a simple daily\n  - paragraph: A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: \"Questions or a correction:\"\n  - link \"hello@dhakaweather.example\":\n    - /url: \"#\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w390-dark.png",
+      "thumbnail": "thumb-w390-dark.webp",
+      "modelImage": "model-w390-dark.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "light",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/258c2428-14e6-49ab-841a-e068b8373c2b/home-0.html",
+      "situation": null,
+      "document": {
+        "width": 834,
+        "height": 3084,
+        "title": "Home",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "text": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "classes": "hm-headline",
+          "eid": "e29",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 414,
+            "width": 786,
+            "height": 95
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Contact",
+          "text": "Contact",
+          "classes": "ds-btn",
+          "eid": "e130",
+          "control": true,
+          "decorative": false,
+          "heading": "The page keeps showing the last day written until the owner…",
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 2639,
+            "width": 80,
+            "height": 44
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 48,
+            "y": 2764,
+            "width": 738,
+            "height": 252
+          },
+          "page": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 234
+          },
+          "left": -24,
+          "right": -24,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 27,
+      "frame": {
+        "header": null,
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Generate a simple daily A short, handwritten forecast for Dhaka, rewritten when…",
+          "classes": "wt-foot",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "The page keeps showing the last day written until the owner…",
+          "part": "footer",
+          "box": {
+            "x": 24,
+            "y": 2763,
+            "width": 786,
+            "height": 321
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Dhaka Weather Home Week ahead About Dhaka's weather Contact Issue no. 142 Writt…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 3084
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "pagehead",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "box": {
+            "x": 24,
+            "y": 414,
+            "width": 786,
+            "height": 95
+          },
+          "content": {
+            "left": 24,
+            "right": 694
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 24,
+            "y": 2763,
+            "width": 786,
+            "height": 321
+          },
+          "content": {
+            "left": 48,
+            "right": 783
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Source Serif 4 Variable",
+        "headingFont": "Fraunces Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Contact",
+            "primary": true,
+            "radius": 0,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Week ahead",
+            "primary": false,
+            "radius": 0,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "footer"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": "Dhaka Weather"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "text": "hello@dhakaweather.example"
+        }
+      ],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "The days after",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "About Dhaka's weather",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Contact",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "The page keeps showing the last day written until the owner asks for an update.",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Contact",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Week ahead",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "hello@dhakaweather.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Dhaka",
+        "Weather",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Issue no. 142",
+        "Written Thursday 12 June",
+        "Dhaka, Bangladesh · 23.81° N, 90.41° E",
+        "Today",
+        "Thursday 12 June: hot and humid, storms by late afternoon",
+        "The figures",
+        "One high, one low, the rain chance and the humidity, as written for this day.",
+        "High",
+        "34",
+        "°C",
+        "Low",
+        "27",
+        "°C",
+        "Rain chance",
+        "70",
+        "%",
+        "Humidity",
+        "82",
+        "%",
+        "What to plan for",
+        "Carry a folding umbrella for the afternoon; storms tend to build after four and pass within the hour. Drink water before you set out, not only when you feel thirsty.",
+        "A storm over the Buriganga, drawn from the day's note.",
+        "Also in this issue",
+        "The days after",
+        "The next five days in Dhaka, written as a short list. A wet week, on the whole.",
+        "Friday",
+        "13 June",
+        "Heavy showers, clearing by evening",
+        "33°",
+        "/ 26°",
+        "Saturday",
+        "14 June",
+        "Overcast, a thunderstorm after lunch",
+        "32°",
+        "/ 26°",
+        "Sunday",
+        "15 June",
+        "Steady rain through the morning",
+        "31°",
+        "/ 25°",
+        "Monday",
+        "16 June",
+        "Hot and hazy, light winds",
+        "35°",
+        "/ 27°",
+        "Tuesday",
+        "17 June",
+        "Cloud building, rain by night",
+        "33°",
+        "/ 26°",
+        "Week ahead",
+        "Elsewhere",
+        "About Dhaka's weather",
+        "Dhaka is hot, wet and never cold for long. Three seasons, what each means for a visitor, and what to carry.",
+        "About Dhaka's weather",
+        "Contact",
+        "A correction to the words above, or a question about the city? Write to the editors and we will read it.",
+        "Contact",
+        "Updated by hand",
+        "The page keeps showing the last day written until the owner asks for an update.",
+        "These words and figures are written into the page, not pulled from a live weather feed. If something looks out of date, tell the editors.",
+        "Contact",
+        "Week ahead",
+        "Generate a simple daily",
+        "A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Questions or a correction:",
+        "hello@dhakaweather.example"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - emphasis: Dhaka\n  - text: Weather\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: Issue no. 142 Written Thursday 12 June Dhaka, Bangladesh · 23.81° N, 90.41° E Today\n  - 'heading \"Thursday 12 June: hot and humid, storms by late afternoon\" [level=1]'\n  - text: The figures\n  - paragraph: One high, one low, the rain chance and the humidity, as written for this day.\n  - text: High 34 °C Low 27 °C Rain chance 70 % Humidity 82 % What to plan for\n  - paragraph: Carry a folding umbrella for the afternoon; storms tend to build after four and pass within the hour. Drink water before you set out, not only when you feel thirsty.\n  - text: A storm over the Buriganga, drawn from the day's note. Also in this issue\n  - heading \"The days after\" [level=2]\n  - paragraph: The next five days in Dhaka, written as a short list. A wet week, on the whole.\n  - text: Friday 13 June Heavy showers, clearing by evening 33° / 26° Saturday 14 June Overcast, a thunderstorm after lunch 32° / 26° Sunday 15 June Steady rain through the morning 31° / 25° Monday 16 June Hot and hazy, light winds 35° / 27° Tuesday 17 June Cloud building, rain by night 33° / 26° Week ahead Elsewhere\n  - heading \"About Dhaka's weather\" [level=2]\n  - paragraph: Dhaka is hot, wet and never cold for long. Three seasons, what each means for a visitor, and what to carry.\n  - text: About Dhaka's weather\n  - heading \"Contact\" [level=2]\n  - paragraph: A correction to the words above, or a question about the city? Write to the editors and we will read it.\n  - text: Contact Updated by hand\n  - heading \"The page keeps showing the last day written until the owner asks for an update.\" [level=2]\n  - paragraph: These words and figures are written into the page, not pulled from a live weather feed. If something looks out of date, tell the editors.\n  - button \"Contact\"\n  - button \"Week ahead\"\n  - paragraph: Generate a simple daily\n  - paragraph: A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: \"Questions or a correction:\"\n  - link \"hello@dhakaweather.example\":\n    - /url: \"#\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w834-light.png",
+      "thumbnail": "thumb-w834-light.webp",
+      "modelImage": "model-w834-light.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "dark",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/258c2428-14e6-49ab-841a-e068b8373c2b/home-0.html",
+      "situation": null,
+      "document": {
+        "width": 834,
+        "height": 3084,
+        "title": "Home",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "text": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "classes": "hm-headline",
+          "eid": "e29",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 414,
+            "width": 786,
+            "height": 95
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Contact",
+          "text": "Contact",
+          "classes": "ds-btn",
+          "eid": "e130",
+          "control": true,
+          "decorative": false,
+          "heading": "The page keeps showing the last day written until the owner…",
+          "part": null,
+          "box": {
+            "x": 24,
+            "y": 2639,
+            "width": 80,
+            "height": 44
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 48,
+            "y": 2764,
+            "width": 738,
+            "height": 252
+          },
+          "page": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 234
+          },
+          "left": -24,
+          "right": -24,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 27,
+      "frame": {
+        "header": null,
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Generate a simple daily A short, handwritten forecast for Dhaka, rewritten when…",
+          "classes": "wt-foot",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "The page keeps showing the last day written until the owner…",
+          "part": "footer",
+          "box": {
+            "x": 24,
+            "y": 2763,
+            "width": 786,
+            "height": 321
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Dhaka Weather Home Week ahead About Dhaka's weather Contact Issue no. 142 Writt…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 3084
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "pagehead",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "box": {
+            "x": 24,
+            "y": 414,
+            "width": 786,
+            "height": 95
+          },
+          "content": {
+            "left": 24,
+            "right": 694
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 24,
+            "y": 2763,
+            "width": 786,
+            "height": 321
+          },
+          "content": {
+            "left": 48,
+            "right": 783
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Source Serif 4 Variable",
+        "headingFont": "Fraunces Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Contact",
+            "primary": true,
+            "radius": 0,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Week ahead",
+            "primary": false,
+            "radius": 0,
+            "background": "#1d1513",
+            "part": null
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "footer"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": "Dhaka Weather"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "text": "hello@dhakaweather.example"
+        }
+      ],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "The days after",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "About Dhaka's weather",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Contact",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "The page keeps showing the last day written until the owner asks for an update.",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Contact",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Week ahead",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "hello@dhakaweather.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Dhaka",
+        "Weather",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Issue no. 142",
+        "Written Thursday 12 June",
+        "Dhaka, Bangladesh · 23.81° N, 90.41° E",
+        "Today",
+        "Thursday 12 June: hot and humid, storms by late afternoon",
+        "The figures",
+        "One high, one low, the rain chance and the humidity, as written for this day.",
+        "High",
+        "34",
+        "°C",
+        "Low",
+        "27",
+        "°C",
+        "Rain chance",
+        "70",
+        "%",
+        "Humidity",
+        "82",
+        "%",
+        "What to plan for",
+        "Carry a folding umbrella for the afternoon; storms tend to build after four and pass within the hour. Drink water before you set out, not only when you feel thirsty.",
+        "A storm over the Buriganga, drawn from the day's note.",
+        "Also in this issue",
+        "The days after",
+        "The next five days in Dhaka, written as a short list. A wet week, on the whole.",
+        "Friday",
+        "13 June",
+        "Heavy showers, clearing by evening",
+        "33°",
+        "/ 26°",
+        "Saturday",
+        "14 June",
+        "Overcast, a thunderstorm after lunch",
+        "32°",
+        "/ 26°",
+        "Sunday",
+        "15 June",
+        "Steady rain through the morning",
+        "31°",
+        "/ 25°",
+        "Monday",
+        "16 June",
+        "Hot and hazy, light winds",
+        "35°",
+        "/ 27°",
+        "Tuesday",
+        "17 June",
+        "Cloud building, rain by night",
+        "33°",
+        "/ 26°",
+        "Week ahead",
+        "Elsewhere",
+        "About Dhaka's weather",
+        "Dhaka is hot, wet and never cold for long. Three seasons, what each means for a visitor, and what to carry.",
+        "About Dhaka's weather",
+        "Contact",
+        "A correction to the words above, or a question about the city? Write to the editors and we will read it.",
+        "Contact",
+        "Updated by hand",
+        "The page keeps showing the last day written until the owner asks for an update.",
+        "These words and figures are written into the page, not pulled from a live weather feed. If something looks out of date, tell the editors.",
+        "Contact",
+        "Week ahead",
+        "Generate a simple daily",
+        "A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Questions or a correction:",
+        "hello@dhakaweather.example"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - emphasis: Dhaka\n  - text: Weather\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: Issue no. 142 Written Thursday 12 June Dhaka, Bangladesh · 23.81° N, 90.41° E Today\n  - 'heading \"Thursday 12 June: hot and humid, storms by late afternoon\" [level=1]'\n  - text: The figures\n  - paragraph: One high, one low, the rain chance and the humidity, as written for this day.\n  - text: High 34 °C Low 27 °C Rain chance 70 % Humidity 82 % What to plan for\n  - paragraph: Carry a folding umbrella for the afternoon; storms tend to build after four and pass within the hour. Drink water before you set out, not only when you feel thirsty.\n  - text: A storm over the Buriganga, drawn from the day's note. Also in this issue\n  - heading \"The days after\" [level=2]\n  - paragraph: The next five days in Dhaka, written as a short list. A wet week, on the whole.\n  - text: Friday 13 June Heavy showers, clearing by evening 33° / 26° Saturday 14 June Overcast, a thunderstorm after lunch 32° / 26° Sunday 15 June Steady rain through the morning 31° / 25° Monday 16 June Hot and hazy, light winds 35° / 27° Tuesday 17 June Cloud building, rain by night 33° / 26° Week ahead Elsewhere\n  - heading \"About Dhaka's weather\" [level=2]\n  - paragraph: Dhaka is hot, wet and never cold for long. Three seasons, what each means for a visitor, and what to carry.\n  - text: About Dhaka's weather\n  - heading \"Contact\" [level=2]\n  - paragraph: A correction to the words above, or a question about the city? Write to the editors and we will read it.\n  - text: Contact Updated by hand\n  - heading \"The page keeps showing the last day written until the owner asks for an update.\" [level=2]\n  - paragraph: These words and figures are written into the page, not pulled from a live weather feed. If something looks out of date, tell the editors.\n  - button \"Contact\"\n  - button \"Week ahead\"\n  - paragraph: Generate a simple daily\n  - paragraph: A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: \"Questions or a correction:\"\n  - link \"hello@dhakaweather.example\":\n    - /url: \"#\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w834-dark.png",
+      "thumbnail": "thumb-w834-dark.webp",
+      "modelImage": "model-w834-dark.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "light",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/258c2428-14e6-49ab-841a-e068b8373c2b/home-0.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 2619,
+        "title": "Home",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "text": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "classes": "hm-headline",
+          "eid": "e29",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 378,
+            "y": 332,
+            "width": 707,
+            "height": 176
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Contact",
+          "text": "Contact",
+          "classes": "ds-btn",
+          "eid": "e130",
+          "control": true,
+          "decorative": false,
+          "heading": "The page keeps showing the last day written until the owner…",
+          "part": null,
+          "box": {
+            "x": 378,
+            "y": 2244,
+            "width": 80,
+            "height": 44
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 128,
+            "y": 2369,
+            "width": 1024,
+            "height": 182
+          },
+          "page": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 183
+          },
+          "left": -24,
+          "right": -24,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 27,
+      "frame": {
+        "header": null,
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Generate a simple daily A short, handwritten forecast for Dhaka, rewritten when…",
+          "classes": "wt-foot",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "The page keeps showing the last day written until the owner…",
+          "part": "footer",
+          "box": {
+            "x": 104,
+            "y": 2368,
+            "width": 1072,
+            "height": 251
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Dhaka Weather Home Week ahead About Dhaka's weather Contact Issue no. 142 Writt…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 2619
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "pagehead",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "box": {
+            "x": 378,
+            "y": 332,
+            "width": 707,
+            "height": 176
+          },
+          "content": {
+            "left": 378,
+            "right": 1025
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 104,
+            "y": 2368,
+            "width": 1072,
+            "height": 251
+          },
+          "content": {
+            "left": 128,
+            "right": 1152
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Source Serif 4 Variable",
+        "headingFont": "Fraunces Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Contact",
+            "primary": true,
+            "radius": 0,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Week ahead",
+            "primary": false,
+            "radius": 0,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "footer"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": "Dhaka Weather"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "text": "hello@dhakaweather.example"
+        }
+      ],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "The days after",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "About Dhaka's weather",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Contact",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "The page keeps showing the last day written until the owner asks for an update.",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Contact",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Week ahead",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "hello@dhakaweather.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Dhaka",
+        "Weather",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Issue no. 142",
+        "Written Thursday 12 June",
+        "Dhaka, Bangladesh · 23.81° N, 90.41° E",
+        "Today",
+        "Thursday 12 June: hot and humid, storms by late afternoon",
+        "The figures",
+        "One high, one low, the rain chance and the humidity, as written for this day.",
+        "High",
+        "34",
+        "°C",
+        "Low",
+        "27",
+        "°C",
+        "Rain chance",
+        "70",
+        "%",
+        "Humidity",
+        "82",
+        "%",
+        "What to plan for",
+        "Carry a folding umbrella for the afternoon; storms tend to build after four and pass within the hour. Drink water before you set out, not only when you feel thirsty.",
+        "A storm over the Buriganga, drawn from the day's note.",
+        "Also in this issue",
+        "The days after",
+        "The next five days in Dhaka, written as a short list. A wet week, on the whole.",
+        "Friday",
+        "13 June",
+        "Heavy showers, clearing by evening",
+        "33°",
+        "/ 26°",
+        "Saturday",
+        "14 June",
+        "Overcast, a thunderstorm after lunch",
+        "32°",
+        "/ 26°",
+        "Sunday",
+        "15 June",
+        "Steady rain through the morning",
+        "31°",
+        "/ 25°",
+        "Monday",
+        "16 June",
+        "Hot and hazy, light winds",
+        "35°",
+        "/ 27°",
+        "Tuesday",
+        "17 June",
+        "Cloud building, rain by night",
+        "33°",
+        "/ 26°",
+        "Week ahead",
+        "Elsewhere",
+        "About Dhaka's weather",
+        "Dhaka is hot, wet and never cold for long. Three seasons, what each means for a visitor, and what to carry.",
+        "About Dhaka's weather",
+        "Contact",
+        "A correction to the words above, or a question about the city? Write to the editors and we will read it.",
+        "Contact",
+        "Updated by hand",
+        "The page keeps showing the last day written until the owner asks for an update.",
+        "These words and figures are written into the page, not pulled from a live weather feed. If something looks out of date, tell the editors.",
+        "Contact",
+        "Week ahead",
+        "Generate a simple daily",
+        "A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Questions or a correction:",
+        "hello@dhakaweather.example"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - emphasis: Dhaka\n  - text: Weather\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: Issue no. 142 Written Thursday 12 June Dhaka, Bangladesh · 23.81° N, 90.41° E Today\n  - 'heading \"Thursday 12 June: hot and humid, storms by late afternoon\" [level=1]'\n  - text: The figures\n  - paragraph: One high, one low, the rain chance and the humidity, as written for this day.\n  - text: High 34 °C Low 27 °C Rain chance 70 % Humidity 82 % What to plan for\n  - paragraph: Carry a folding umbrella for the afternoon; storms tend to build after four and pass within the hour. Drink water before you set out, not only when you feel thirsty.\n  - text: A storm over the Buriganga, drawn from the day's note. Also in this issue\n  - heading \"The days after\" [level=2]\n  - paragraph: The next five days in Dhaka, written as a short list. A wet week, on the whole.\n  - text: Friday 13 June Heavy showers, clearing by evening 33° / 26° Saturday 14 June Overcast, a thunderstorm after lunch 32° / 26° Sunday 15 June Steady rain through the morning 31° / 25° Monday 16 June Hot and hazy, light winds 35° / 27° Tuesday 17 June Cloud building, rain by night 33° / 26° Week ahead Elsewhere\n  - heading \"About Dhaka's weather\" [level=2]\n  - paragraph: Dhaka is hot, wet and never cold for long. Three seasons, what each means for a visitor, and what to carry.\n  - text: About Dhaka's weather\n  - heading \"Contact\" [level=2]\n  - paragraph: A correction to the words above, or a question about the city? Write to the editors and we will read it.\n  - text: Contact Updated by hand\n  - heading \"The page keeps showing the last day written until the owner asks for an update.\" [level=2]\n  - paragraph: These words and figures are written into the page, not pulled from a live weather feed. If something looks out of date, tell the editors.\n  - button \"Contact\"\n  - button \"Week ahead\"\n  - paragraph: Generate a simple daily\n  - paragraph: A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: \"Questions or a correction:\"\n  - link \"hello@dhakaweather.example\":\n    - /url: \"#\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w1280-light.png",
+      "thumbnail": "thumb-w1280-light.webp",
+      "modelImage": "model-w1280-light.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "dark",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/258c2428-14e6-49ab-841a-e068b8373c2b/home-0.html",
+      "situation": null,
+      "document": {
+        "width": 1280,
+        "height": 2619,
+        "title": "Home",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "text": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "classes": "hm-headline",
+          "eid": "e29",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 378,
+            "y": 332,
+            "width": 707,
+            "height": 176
+          },
+          "shown": true
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Contact",
+          "text": "Contact",
+          "classes": "ds-btn",
+          "eid": "e130",
+          "control": true,
+          "decorative": false,
+          "heading": "The page keeps showing the last day written until the owner…",
+          "part": null,
+          "box": {
+            "x": 378,
+            "y": 2244,
+            "width": 80,
+            "height": 44
+          },
+          "shown": true
+        },
+        "columns": {
+          "bar": {
+            "x": 128,
+            "y": 2369,
+            "width": 1024,
+            "height": 182
+          },
+          "page": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 183
+          },
+          "left": -24,
+          "right": -24,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [],
+        "messagesShowing": []
+      },
+      "firstContentTop": 27,
+      "frame": {
+        "header": null,
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Generate a simple daily A short, handwritten forecast for Dhaka, rewritten when…",
+          "classes": "wt-foot",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "The page keeps showing the last day written until the owner…",
+          "part": "footer",
+          "box": {
+            "x": 104,
+            "y": 2368,
+            "width": 1072,
+            "height": 251
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Dhaka Weather Home Week ahead About Dhaka's weather Contact Issue no. 142 Writt…",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 2619
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "pagehead",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "box": {
+            "x": 378,
+            "y": 332,
+            "width": 707,
+            "height": 176
+          },
+          "content": {
+            "left": 378,
+            "right": 1025
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 104,
+            "y": 2368,
+            "width": 1072,
+            "height": 251
+          },
+          "content": {
+            "left": 128,
+            "right": 1152
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Source Serif 4 Variable",
+        "headingFont": "Fraunces Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Contact",
+            "primary": true,
+            "radius": 0,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Week ahead",
+            "primary": false,
+            "radius": 0,
+            "background": "#1d1513",
+            "part": null
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "footer"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": "Dhaka Weather"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "text": "hello@dhakaweather.example"
+        }
+      ],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "level": 1,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "The days after",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "About Dhaka's weather",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Contact",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "The page keeps showing the last day written until the owner asks for an update.",
+          "level": 2,
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Contact",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Week ahead",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "hello@dhakaweather.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Dhaka",
+        "Weather",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Issue no. 142",
+        "Written Thursday 12 June",
+        "Dhaka, Bangladesh · 23.81° N, 90.41° E",
+        "Today",
+        "Thursday 12 June: hot and humid, storms by late afternoon",
+        "The figures",
+        "One high, one low, the rain chance and the humidity, as written for this day.",
+        "High",
+        "34",
+        "°C",
+        "Low",
+        "27",
+        "°C",
+        "Rain chance",
+        "70",
+        "%",
+        "Humidity",
+        "82",
+        "%",
+        "What to plan for",
+        "Carry a folding umbrella for the afternoon; storms tend to build after four and pass within the hour. Drink water before you set out, not only when you feel thirsty.",
+        "A storm over the Buriganga, drawn from the day's note.",
+        "Also in this issue",
+        "The days after",
+        "The next five days in Dhaka, written as a short list. A wet week, on the whole.",
+        "Friday",
+        "13 June",
+        "Heavy showers, clearing by evening",
+        "33°",
+        "/ 26°",
+        "Saturday",
+        "14 June",
+        "Overcast, a thunderstorm after lunch",
+        "32°",
+        "/ 26°",
+        "Sunday",
+        "15 June",
+        "Steady rain through the morning",
+        "31°",
+        "/ 25°",
+        "Monday",
+        "16 June",
+        "Hot and hazy, light winds",
+        "35°",
+        "/ 27°",
+        "Tuesday",
+        "17 June",
+        "Cloud building, rain by night",
+        "33°",
+        "/ 26°",
+        "Week ahead",
+        "Elsewhere",
+        "About Dhaka's weather",
+        "Dhaka is hot, wet and never cold for long. Three seasons, what each means for a visitor, and what to carry.",
+        "About Dhaka's weather",
+        "Contact",
+        "A correction to the words above, or a question about the city? Write to the editors and we will read it.",
+        "Contact",
+        "Updated by hand",
+        "The page keeps showing the last day written until the owner asks for an update.",
+        "These words and figures are written into the page, not pulled from a live weather feed. If something looks out of date, tell the editors.",
+        "Contact",
+        "Week ahead",
+        "Generate a simple daily",
+        "A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Questions or a correction:",
+        "hello@dhakaweather.example"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": {
+        "checked": 3,
+        "dead": [],
+        "unknownGotos": []
+      },
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - emphasis: Dhaka\n  - text: Weather\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: Issue no. 142 Written Thursday 12 June Dhaka, Bangladesh · 23.81° N, 90.41° E Today\n  - 'heading \"Thursday 12 June: hot and humid, storms by late afternoon\" [level=1]'\n  - text: The figures\n  - paragraph: One high, one low, the rain chance and the humidity, as written for this day.\n  - text: High 34 °C Low 27 °C Rain chance 70 % Humidity 82 % What to plan for\n  - paragraph: Carry a folding umbrella for the afternoon; storms tend to build after four and pass within the hour. Drink water before you set out, not only when you feel thirsty.\n  - text: A storm over the Buriganga, drawn from the day's note. Also in this issue\n  - heading \"The days after\" [level=2]\n  - paragraph: The next five days in Dhaka, written as a short list. A wet week, on the whole.\n  - text: Friday 13 June Heavy showers, clearing by evening 33° / 26° Saturday 14 June Overcast, a thunderstorm after lunch 32° / 26° Sunday 15 June Steady rain through the morning 31° / 25° Monday 16 June Hot and hazy, light winds 35° / 27° Tuesday 17 June Cloud building, rain by night 33° / 26° Week ahead Elsewhere\n  - heading \"About Dhaka's weather\" [level=2]\n  - paragraph: Dhaka is hot, wet and never cold for long. Three seasons, what each means for a visitor, and what to carry.\n  - text: About Dhaka's weather\n  - heading \"Contact\" [level=2]\n  - paragraph: A correction to the words above, or a question about the city? Write to the editors and we will read it.\n  - text: Contact Updated by hand\n  - heading \"The page keeps showing the last day written until the owner asks for an update.\" [level=2]\n  - paragraph: These words and figures are written into the page, not pulled from a live weather feed. If something looks out of date, tell the editors.\n  - button \"Contact\"\n  - button \"Week ahead\"\n  - paragraph: Generate a simple daily\n  - paragraph: A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: \"Questions or a correction:\"\n  - link \"hello@dhakaweather.example\":\n    - /url: \"#\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w1280-dark.png",
+      "thumbnail": "thumb-w1280-dark.webp",
+      "modelImage": "model-w1280-dark.jpg"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-24T12:30:45.144Z"
+}

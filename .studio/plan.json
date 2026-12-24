@@ -1,0 +1,95 @@
+{
+  "plan": 1,
+  "title": "First version",
+  "buildNow": [
+    "T01",
+    "T02",
+    "T03",
+    "T04"
+  ],
+  "steps": [
+    {
+      "key": "T01",
+      "title": "Today\u0027s weather on Home, with the top menu",
+      "covers": [
+        "WT-01"
+      ],
+      "redraws": null,
+      "doneWhen": "WT-01 AC1\u2013AC2 hold",
+      "built": false
+    },
+    {
+      "key": "T02",
+      "title": "The week ahead page",
+      "covers": [
+        "WT-02"
+      ],
+      "redraws": null,
+      "doneWhen": "WT-02 AC1\u2013AC2 hold",
+      "built": false
+    },
+    {
+      "key": "T03",
+      "title": "About Dhaka\u0027s weather",
+      "covers": [
+        "WT-03"
+      ],
+      "redraws": null,
+      "doneWhen": "WT-03 AC1\u2013AC2 hold",
+      "built": false
+    },
+    {
+      "key": "T04",
+      "title": "Contact page and message form",
+      "covers": [
+        "WT-04"
+      ],
+      "redraws": null,
+      "doneWhen": "WT-04 AC1\u2013AC3 hold",
+      "built": false
+    }
+  ],
+  "features": [
+    {
+      "key": "WT-01",
+      "name": "Today\u0027s Dhaka weather on Home",
+      "area": "Weather pages",
+      "change": "add",
+      "checks": [
+        "WT-01 AC1",
+        "WT-01 AC2"
+      ]
+    },
+    {
+      "key": "WT-02",
+      "name": "The week ahead",
+      "area": "Weather pages",
+      "change": "add",
+      "checks": [
+        "WT-02 AC1",
+        "WT-02 AC2"
+      ]
+    },
+    {
+      "key": "WT-03",
+      "name": "About Dhaka\u0027s weather",
+      "area": "Weather pages",
+      "change": "add",
+      "checks": [
+        "WT-03 AC1",
+        "WT-03 AC2"
+      ]
+    },
+    {
+      "key": "WT-04",
+      "name": "Contact page and message form",
+      "area": "Weather pages",
+      "change": "add",
+      "checks": [
+        "WT-04 AC1",
+        "WT-04 AC2",
+        "WT-04 AC3"
+      ]
+    }
+  ]
+}

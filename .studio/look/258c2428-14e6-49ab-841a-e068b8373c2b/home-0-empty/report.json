@@ -1,0 +1,2645 @@
+{
+  "version": 1,
+  "target": ".studio/look/258c2428-14e6-49ab-841a-e068b8373c2b/home-0.html",
+  "kind": "file",
+  "situation": "empty",
+  "startedAt": "2026-12-24T12:30:46.621Z",
+  "views": [
+    {
+      "width": 390,
+      "mode": "light",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/258c2428-14e6-49ab-841a-e068b8373c2b/home-0.html",
+      "situation": {
+        "name": "empty",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 390,
+        "height": 1191,
+        "title": "Home",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "text": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "classes": "hm-headline",
+          "eid": "e29",
+          "control": false,
+          "decorative": false,
+          "heading": "No forecast written yet",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Contact",
+          "text": "Contact",
+          "classes": "ds-btn",
+          "eid": "e130",
+          "control": true,
+          "decorative": false,
+          "heading": "No forecast written yet",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": {
+          "bar": {
+            "x": 32,
+            "y": 821,
+            "width": 326,
+            "height": 303
+          },
+          "page": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 277
+          },
+          "left": -16,
+          "right": -16,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [
+          "empty"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 29,
+      "frame": {
+        "header": null,
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Generate a simple daily A short, handwritten forecast for Dhaka, rewritten when…",
+          "classes": "wt-foot",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "No forecast written yet",
+          "part": "footer",
+          "box": {
+            "x": 16,
+            "y": 820,
+            "width": 358,
+            "height": 372
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Dhaka Weather Home Week ahead About Dhaka's weather Contact Today Home Today's …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 1191
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "pagehead",
+          "name": "Home",
+          "box": {
+            "x": 16,
+            "y": 297,
+            "width": 358,
+            "height": 81
+          },
+          "content": {
+            "left": 16,
+            "right": 293
+          }
+        },
+        {
+          "kind": "section",
+          "name": "No forecast written yet",
+          "box": {
+            "x": 16,
+            "y": 409,
+            "width": 358,
+            "height": 378
+          },
+          "content": {
+            "left": 36,
+            "right": 354
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 16,
+            "y": 820,
+            "width": 358,
+            "height": 372
+          },
+          "content": {
+            "left": 32,
+            "right": 355
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Source Serif 4 Variable",
+        "headingFont": "Fraunces Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Week ahead",
+            "primary": true,
+            "radius": 0,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "footer"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": "Dhaka Weather"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "text": "hello@dhakaweather.example"
+        }
+      ],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Home",
+          "level": 1,
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "heading",
+          "name": "No forecast written yet",
+          "level": 2,
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "hello@dhakaweather.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Dhaka",
+        "Weather",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Today",
+        "Home",
+        "Today's Dhaka weather will appear here.",
+        "No forecast written yet",
+        "The day and date, the weather line and the figures are written in when the owner updates the page. Until then, the Week ahead page shows what was last written.",
+        "Week ahead",
+        "Generate a simple daily",
+        "A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Questions or a correction:",
+        "hello@dhakaweather.example"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - emphasis: Dhaka\n  - text: Weather\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: Today\n  - heading \"Home\" [level=1]\n  - paragraph: Today's Dhaka weather will appear here.\n  - img\n  - heading \"No forecast written yet\" [level=2]\n  - paragraph: The day and date, the weather line and the figures are written in when the owner updates the page. Until then, the Week ahead page shows what was last written.\n  - text: Week ahead\n  - paragraph: Generate a simple daily\n  - paragraph: A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: \"Questions or a correction:\"\n  - link \"hello@dhakaweather.example\":\n    - /url: \"#\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w390-light.png",
+      "thumbnail": "thumb-w390-light.webp",
+      "modelImage": "model-w390-light.jpg"
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/258c2428-14e6-49ab-841a-e068b8373c2b/home-0.html",
+      "situation": {
+        "name": "empty",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 390,
+        "height": 1191,
+        "title": "Home",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "text": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "classes": "hm-headline",
+          "eid": "e29",
+          "control": false,
+          "decorative": false,
+          "heading": "No forecast written yet",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Contact",
+          "text": "Contact",
+          "classes": "ds-btn",
+          "eid": "e130",
+          "control": true,
+          "decorative": false,
+          "heading": "No forecast written yet",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": {
+          "bar": {
+            "x": 32,
+            "y": 821,
+            "width": 326,
+            "height": 303
+          },
+          "page": {
+            "x": 16,
+            "y": 0,
+            "width": 358,
+            "height": 277
+          },
+          "left": -16,
+          "right": -16,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [
+          "empty"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 29,
+      "frame": {
+        "header": null,
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Generate a simple daily A short, handwritten forecast for Dhaka, rewritten when…",
+          "classes": "wt-foot",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "No forecast written yet",
+          "part": "footer",
+          "box": {
+            "x": 16,
+            "y": 820,
+            "width": 358,
+            "height": 372
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Dhaka Weather Home Week ahead About Dhaka's weather Contact Today Home Today's …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 1191
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "pagehead",
+          "name": "Home",
+          "box": {
+            "x": 16,
+            "y": 297,
+            "width": 358,
+            "height": 81
+          },
+          "content": {
+            "left": 16,
+            "right": 293
+          }
+        },
+        {
+          "kind": "section",
+          "name": "No forecast written yet",
+          "box": {
+            "x": 16,
+            "y": 409,
+            "width": 358,
+            "height": 378
+          },
+          "content": {
+            "left": 36,
+            "right": 354
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 16,
+            "y": 820,
+            "width": 358,
+            "height": 372
+          },
+          "content": {
+            "left": 32,
+            "right": 355
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Source Serif 4 Variable",
+        "headingFont": "Fraunces Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Week ahead",
+            "primary": true,
+            "radius": 0,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "footer"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": "Dhaka Weather"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "text": "hello@dhakaweather.example"
+        }
+      ],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Home",
+          "level": 1,
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "heading",
+          "name": "No forecast written yet",
+          "level": 2,
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "hello@dhakaweather.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Dhaka",
+        "Weather",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Today",
+        "Home",
+        "Today's Dhaka weather will appear here.",
+        "No forecast written yet",
+        "The day and date, the weather line and the figures are written in when the owner updates the page. Until then, the Week ahead page shows what was last written.",
+        "Week ahead",
+        "Generate a simple daily",
+        "A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Questions or a correction:",
+        "hello@dhakaweather.example"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - emphasis: Dhaka\n  - text: Weather\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: Today\n  - heading \"Home\" [level=1]\n  - paragraph: Today's Dhaka weather will appear here.\n  - img\n  - heading \"No forecast written yet\" [level=2]\n  - paragraph: The day and date, the weather line and the figures are written in when the owner updates the page. Until then, the Week ahead page shows what was last written.\n  - text: Week ahead\n  - paragraph: Generate a simple daily\n  - paragraph: A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: \"Questions or a correction:\"\n  - link \"hello@dhakaweather.example\":\n    - /url: \"#\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w390-dark.png",
+      "thumbnail": "thumb-w390-dark.webp",
+      "modelImage": "model-w390-dark.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "light",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/258c2428-14e6-49ab-841a-e068b8373c2b/home-0.html",
+      "situation": {
+        "name": "empty",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 834,
+        "height": 1112,
+        "title": "Home",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "text": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "classes": "hm-headline",
+          "eid": "e29",
+          "control": false,
+          "decorative": false,
+          "heading": "No forecast written yet",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Contact",
+          "text": "Contact",
+          "classes": "ds-btn",
+          "eid": "e130",
+          "control": true,
+          "decorative": false,
+          "heading": "No forecast written yet",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": {
+          "bar": {
+            "x": 48,
+            "y": 790,
+            "width": 738,
+            "height": 252
+          },
+          "page": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 234
+          },
+          "left": -24,
+          "right": -24,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [
+          "empty"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 27,
+      "frame": {
+        "header": null,
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Generate a simple daily A short, handwritten forecast for Dhaka, rewritten when…",
+          "classes": "wt-foot",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "No forecast written yet",
+          "part": "footer",
+          "box": {
+            "x": 24,
+            "y": 789,
+            "width": 786,
+            "height": 321
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Dhaka Weather Home Week ahead About Dhaka's weather Contact Today Home Today's …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1111
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "pagehead",
+          "name": "Home",
+          "box": {
+            "x": 24,
+            "y": 266,
+            "width": 786,
+            "height": 82
+          },
+          "content": {
+            "left": 24,
+            "right": 301
+          }
+        },
+        {
+          "kind": "section",
+          "name": "No forecast written yet",
+          "box": {
+            "x": 24,
+            "y": 396,
+            "width": 786,
+            "height": 361
+          },
+          "content": {
+            "left": 59,
+            "right": 775
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 24,
+            "y": 789,
+            "width": 786,
+            "height": 321
+          },
+          "content": {
+            "left": 48,
+            "right": 783
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Source Serif 4 Variable",
+        "headingFont": "Fraunces Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Week ahead",
+            "primary": true,
+            "radius": 0,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "footer"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": "Dhaka Weather"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "text": "hello@dhakaweather.example"
+        }
+      ],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Home",
+          "level": 1,
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "heading",
+          "name": "No forecast written yet",
+          "level": 2,
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "hello@dhakaweather.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Dhaka",
+        "Weather",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Today",
+        "Home",
+        "Today's Dhaka weather will appear here.",
+        "No forecast written yet",
+        "The day and date, the weather line and the figures are written in when the owner updates the page. Until then, the Week ahead page shows what was last written.",
+        "Week ahead",
+        "Generate a simple daily",
+        "A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Questions or a correction:",
+        "hello@dhakaweather.example"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - emphasis: Dhaka\n  - text: Weather\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: Today\n  - heading \"Home\" [level=1]\n  - paragraph: Today's Dhaka weather will appear here.\n  - img\n  - heading \"No forecast written yet\" [level=2]\n  - paragraph: The day and date, the weather line and the figures are written in when the owner updates the page. Until then, the Week ahead page shows what was last written.\n  - text: Week ahead\n  - paragraph: Generate a simple daily\n  - paragraph: A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: \"Questions or a correction:\"\n  - link \"hello@dhakaweather.example\":\n    - /url: \"#\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w834-light.png",
+      "thumbnail": "thumb-w834-light.webp",
+      "modelImage": "model-w834-light.jpg"
+    },
+    {
+      "width": 834,
+      "mode": "dark",
+      "viewport": {
+        "width": 834,
+        "height": 1112
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/258c2428-14e6-49ab-841a-e068b8373c2b/home-0.html",
+      "situation": {
+        "name": "empty",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 834,
+        "height": 1112,
+        "title": "Home",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "text": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "classes": "hm-headline",
+          "eid": "e29",
+          "control": false,
+          "decorative": false,
+          "heading": "No forecast written yet",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Contact",
+          "text": "Contact",
+          "classes": "ds-btn",
+          "eid": "e130",
+          "control": true,
+          "decorative": false,
+          "heading": "No forecast written yet",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": {
+          "bar": {
+            "x": 48,
+            "y": 790,
+            "width": 738,
+            "height": 252
+          },
+          "page": {
+            "x": 24,
+            "y": 0,
+            "width": 786,
+            "height": 234
+          },
+          "left": -24,
+          "right": -24,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [
+          "empty"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 27,
+      "frame": {
+        "header": null,
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Generate a simple daily A short, handwritten forecast for Dhaka, rewritten when…",
+          "classes": "wt-foot",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "No forecast written yet",
+          "part": "footer",
+          "box": {
+            "x": 24,
+            "y": 789,
+            "width": 786,
+            "height": 321
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Dhaka Weather Home Week ahead About Dhaka's weather Contact Today Home Today's …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 834,
+            "height": 1111
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "pagehead",
+          "name": "Home",
+          "box": {
+            "x": 24,
+            "y": 266,
+            "width": 786,
+            "height": 82
+          },
+          "content": {
+            "left": 24,
+            "right": 301
+          }
+        },
+        {
+          "kind": "section",
+          "name": "No forecast written yet",
+          "box": {
+            "x": 24,
+            "y": 396,
+            "width": 786,
+            "height": 361
+          },
+          "content": {
+            "left": 59,
+            "right": 775
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 24,
+            "y": 789,
+            "width": 786,
+            "height": 321
+          },
+          "content": {
+            "left": 48,
+            "right": 783
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Source Serif 4 Variable",
+        "headingFont": "Fraunces Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Week ahead",
+            "primary": true,
+            "radius": 0,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "footer"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": "Dhaka Weather"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "text": "hello@dhakaweather.example"
+        }
+      ],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Home",
+          "level": 1,
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "heading",
+          "name": "No forecast written yet",
+          "level": 2,
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "hello@dhakaweather.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Dhaka",
+        "Weather",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Today",
+        "Home",
+        "Today's Dhaka weather will appear here.",
+        "No forecast written yet",
+        "The day and date, the weather line and the figures are written in when the owner updates the page. Until then, the Week ahead page shows what was last written.",
+        "Week ahead",
+        "Generate a simple daily",
+        "A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Questions or a correction:",
+        "hello@dhakaweather.example"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - emphasis: Dhaka\n  - text: Weather\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: Today\n  - heading \"Home\" [level=1]\n  - paragraph: Today's Dhaka weather will appear here.\n  - img\n  - heading \"No forecast written yet\" [level=2]\n  - paragraph: The day and date, the weather line and the figures are written in when the owner updates the page. Until then, the Week ahead page shows what was last written.\n  - text: Week ahead\n  - paragraph: Generate a simple daily\n  - paragraph: A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: \"Questions or a correction:\"\n  - link \"hello@dhakaweather.example\":\n    - /url: \"#\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w834-dark.png",
+      "thumbnail": "thumb-w834-dark.webp",
+      "modelImage": "model-w834-dark.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "light",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/258c2428-14e6-49ab-841a-e068b8373c2b/home-0.html",
+      "situation": {
+        "name": "empty",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 1280,
+        "height": 1004,
+        "title": "Home",
+        "rootClass": "",
+        "prefersDark": false
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "text": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "classes": "hm-headline",
+          "eid": "e29",
+          "control": false,
+          "decorative": false,
+          "heading": "No forecast written yet",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Contact",
+          "text": "Contact",
+          "classes": "ds-btn",
+          "eid": "e130",
+          "control": true,
+          "decorative": false,
+          "heading": "No forecast written yet",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": {
+          "bar": {
+            "x": 128,
+            "y": 754,
+            "width": 1024,
+            "height": 182
+          },
+          "page": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 183
+          },
+          "left": -24,
+          "right": -24,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [
+          "empty"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 27,
+      "frame": {
+        "header": null,
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Generate a simple daily A short, handwritten forecast for Dhaka, rewritten when…",
+          "classes": "wt-foot",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "No forecast written yet",
+          "part": "footer",
+          "box": {
+            "x": 104,
+            "y": 753,
+            "width": 1072,
+            "height": 251
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Dhaka Weather Home Week ahead About Dhaka's weather Contact Today Home Today's …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 1004
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "pagehead",
+          "name": "Home",
+          "box": {
+            "x": 104,
+            "y": 215,
+            "width": 1072,
+            "height": 97
+          },
+          "content": {
+            "left": 104,
+            "right": 381
+          }
+        },
+        {
+          "kind": "section",
+          "name": "No forecast written yet",
+          "box": {
+            "x": 104,
+            "y": 360,
+            "width": 1072,
+            "height": 361
+          },
+          "content": {
+            "left": 132,
+            "right": 1148
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 104,
+            "y": 753,
+            "width": 1072,
+            "height": 251
+          },
+          "content": {
+            "left": 128,
+            "right": 1152
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Source Serif 4 Variable",
+        "headingFont": "Fraunces Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Week ahead",
+            "primary": true,
+            "radius": 0,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "footer"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": "Dhaka Weather"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "text": "hello@dhakaweather.example"
+        }
+      ],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Home",
+          "level": 1,
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "heading",
+          "name": "No forecast written yet",
+          "level": 2,
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "hello@dhakaweather.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Dhaka",
+        "Weather",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Today",
+        "Home",
+        "Today's Dhaka weather will appear here.",
+        "No forecast written yet",
+        "The day and date, the weather line and the figures are written in when the owner updates the page. Until then, the Week ahead page shows what was last written.",
+        "Week ahead",
+        "Generate a simple daily",
+        "A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Questions or a correction:",
+        "hello@dhakaweather.example"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - emphasis: Dhaka\n  - text: Weather\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: Today\n  - heading \"Home\" [level=1]\n  - paragraph: Today's Dhaka weather will appear here.\n  - img\n  - heading \"No forecast written yet\" [level=2]\n  - paragraph: The day and date, the weather line and the figures are written in when the owner updates the page. Until then, the Week ahead page shows what was last written.\n  - text: Week ahead\n  - paragraph: Generate a simple daily\n  - paragraph: A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: \"Questions or a correction:\"\n  - link \"hello@dhakaweather.example\":\n    - /url: \"#\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w1280-light.png",
+      "thumbnail": "thumb-w1280-light.webp",
+      "modelImage": "model-w1280-light.jpg"
+    },
+    {
+      "width": 1280,
+      "mode": "dark",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "title": "Home",
+      "url": "file:///workspace/.studio/look/258c2428-14e6-49ab-841a-e068b8373c2b/home-0.html",
+      "situation": {
+        "name": "empty",
+        "found": true,
+        "replaced": true
+      },
+      "document": {
+        "width": 1280,
+        "height": 1004,
+        "title": "Home",
+        "rootClass": "dark",
+        "prefersDark": true
+      },
+      "overflow": {
+        "horizontal": false,
+        "by": 0,
+        "scrollable": false,
+        "elements": []
+      },
+      "clipped": [],
+      "scrolledAway": [],
+      "crowded": [],
+      "columnBackgrounds": [],
+      "covered": [],
+      "smallControls": [],
+      "logos": [],
+      "expectations": {
+        "title": {
+          "tag": "h1",
+          "role": "heading",
+          "name": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "text": "Thursday 12 June: hot and humid, storms by late afternoon",
+          "classes": "hm-headline",
+          "eid": "e29",
+          "control": false,
+          "decorative": false,
+          "heading": "No forecast written yet",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "mainAction": {
+          "tag": "button",
+          "role": "button",
+          "name": "Contact",
+          "text": "Contact",
+          "classes": "ds-btn",
+          "eid": "e130",
+          "control": true,
+          "decorative": false,
+          "heading": "No forecast written yet",
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          "shown": false
+        },
+        "columns": {
+          "bar": {
+            "x": 128,
+            "y": 754,
+            "width": 1024,
+            "height": 182
+          },
+          "page": {
+            "x": 104,
+            "y": 0,
+            "width": 1072,
+            "height": 183
+          },
+          "left": -24,
+          "right": -24,
+          "split": false
+        },
+        "themeSwitch": {
+          "count": 2,
+          "reachable": true,
+          "how": "shown"
+        },
+        "situationsShowing": [
+          "empty"
+        ],
+        "messagesShowing": []
+      },
+      "firstContentTop": 27,
+      "frame": {
+        "header": null,
+        "footer": {
+          "tag": "footer",
+          "role": "generic",
+          "name": "",
+          "text": "Generate a simple daily A short, handwritten forecast for Dhaka, rewritten when…",
+          "classes": "wt-foot",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": "No forecast written yet",
+          "part": "footer",
+          "box": {
+            "x": 104,
+            "y": 753,
+            "width": 1072,
+            "height": 251
+          },
+          "atBottom": true
+        },
+        "sidebar": null,
+        "main": {
+          "tag": "main",
+          "role": "main",
+          "name": "",
+          "text": "Dhaka Weather Home Week ahead About Dhaka's weather Contact Today Home Today's …",
+          "classes": "",
+          "eid": "e1",
+          "control": false,
+          "decorative": false,
+          "heading": null,
+          "part": null,
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 1004
+          }
+        }
+      },
+      "regions": [
+        {
+          "kind": "pagehead",
+          "name": "Home",
+          "box": {
+            "x": 104,
+            "y": 215,
+            "width": 1072,
+            "height": 97
+          },
+          "content": {
+            "left": 104,
+            "right": 381
+          }
+        },
+        {
+          "kind": "section",
+          "name": "No forecast written yet",
+          "box": {
+            "x": 104,
+            "y": 360,
+            "width": 1072,
+            "height": 361
+          },
+          "content": {
+            "left": 132,
+            "right": 1148
+          }
+        },
+        {
+          "kind": "footer",
+          "name": "",
+          "box": {
+            "x": 104,
+            "y": 753,
+            "width": 1072,
+            "height": 251
+          },
+          "content": {
+            "left": 128,
+            "right": 1152
+          }
+        }
+      ],
+      "styles": {
+        "fontFamily": "Source Serif 4 Variable",
+        "headingFont": "Fraunces Variable",
+        "buttons": [
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": null
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Week ahead",
+            "primary": true,
+            "radius": 0,
+            "background": null,
+            "part": null
+          },
+          {
+            "name": "Light",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          },
+          {
+            "name": "Dark",
+            "primary": false,
+            "radius": 999,
+            "background": "#ffffff",
+            "part": "footer"
+          },
+          {
+            "name": "Auto",
+            "primary": false,
+            "radius": 999,
+            "background": null,
+            "part": "footer"
+          }
+        ],
+        "cards": []
+      },
+      "states": [
+        {
+          "name": "empty",
+          "hidden": false,
+          "replaces": "content",
+          "rootClass": null
+        },
+        {
+          "name": "error",
+          "hidden": true,
+          "replaces": "content",
+          "rootClass": null
+        }
+      ],
+      "gotos": [
+        {
+          "target": "home",
+          "text": "Dhaka Weather"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "home",
+          "text": "Home"
+        },
+        {
+          "target": "week-ahead",
+          "text": "Week ahead"
+        },
+        {
+          "target": "about",
+          "text": "About Dhaka's weather"
+        },
+        {
+          "target": "contact",
+          "text": "Contact"
+        }
+      ],
+      "links": [
+        {
+          "href": "#",
+          "text": "hello@dhakaweather.example"
+        }
+      ],
+      "accessibility": [
+        {
+          "role": "main",
+          "name": "",
+          "depth": 0
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "heading",
+          "name": "Home",
+          "level": 1,
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "heading",
+          "name": "No forecast written yet",
+          "level": 2,
+          "depth": 1,
+          "state": "empty"
+        },
+        {
+          "role": "navigation",
+          "name": "Pages",
+          "depth": 1
+        },
+        {
+          "role": "link",
+          "name": "hello@dhakaweather.example",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Light",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Dark",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        },
+        {
+          "role": "button",
+          "name": "Auto",
+          "depth": 1
+        },
+        {
+          "role": "img",
+          "name": "",
+          "depth": 1
+        }
+      ],
+      "texts": [
+        "Dhaka",
+        "Weather",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Today",
+        "Home",
+        "Today's Dhaka weather will appear here.",
+        "No forecast written yet",
+        "The day and date, the weather line and the figures are written in when the owner updates the page. Until then, the Week ahead page shows what was last written.",
+        "Week ahead",
+        "Generate a simple daily",
+        "A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.",
+        "Home",
+        "Week ahead",
+        "About Dhaka's weather",
+        "Contact",
+        "Questions or a correction:",
+        "hello@dhakaweather.example"
+      ],
+      "lowContrast": [],
+      "lowContrastCount": 0,
+      "controls": null,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "ariaSnapshot": "- main:\n  - emphasis: Dhaka\n  - text: Weather\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: Today\n  - heading \"Home\" [level=1]\n  - paragraph: Today's Dhaka weather will appear here.\n  - img\n  - heading \"No forecast written yet\" [level=2]\n  - paragraph: The day and date, the weather line and the figures are written in when the owner updates the page. Until then, the Week ahead page shows what was last written.\n  - text: Week ahead\n  - paragraph: Generate a simple daily\n  - paragraph: A short, handwritten forecast for Dhaka, rewritten when the weather turns. No feed, no alerts, nothing saved.\n  - navigation \"Pages\": Home Week ahead About Dhaka's weather Contact\n  - text: \"Questions or a correction:\"\n  - link \"hello@dhakaweather.example\":\n    - /url: \"#\"\n  - group \"Colour mode\":\n    - button \"Light\":\n      - img\n    - button \"Dark\":\n      - img\n    - button \"Auto\":\n      - img",
+      "screenshot": "w1280-dark.png",
+      "thumbnail": "thumb-w1280-dark.webp",
+      "modelImage": "model-w1280-dark.jpg"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-24T12:30:59.712Z"
+}

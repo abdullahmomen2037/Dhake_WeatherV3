@@ -4,6 +4,7 @@
 // then `git diff` shows what to carry over.
 import type { MouseEvent } from "react";
 import { FooterPart } from "../../app/layout/FooterPart";
+import { site, today, weekAhead, weekSummary } from "../../content/weather";
 import "./HomeScreen.css";
 
 /** The situations the design shows: the screen as it usually is, then each one drawn. Show the one the real data or request is in. */
@@ -104,13 +105,13 @@ export function HomeScreen({ situation = "normal", onNavigate }: { situation?: H
           <div>
             <div className="ds-page" style={{ paddingBottom: "0" }}>
               <div className="hm-rubric">
-                <span className="hm-issue" data-sample="">Issue no. 142</span>
+                <span className="hm-issue">Issue no. {site.issue}</span>
                 {" "}
-                <span className="ds-label-caps" data-sample="">Written Thursday 12 June</span>
+                <span className="ds-label-caps">Written {today.written}</span>
                 {" "}
                 <span className="ds-spacer" style={{ flex: "1" }} />
                 {" "}
-                <span className="ds-label-caps">Dhaka, Bangladesh · 23.81° N, 90.41° E</span>
+                <span className="ds-label-caps">Dhaka, Bangladesh · {site.coords}</span>
               </div>
             </div>
             <div className="ds-page" style={{ paddingBottom: "0" }}>
@@ -119,7 +120,7 @@ export function HomeScreen({ situation = "normal", onNavigate }: { situation?: H
                   <span className="ds-label-caps">Today</span>
                 </div>
                 <div className="hm-main">
-                  <h1 className="hm-headline" data-sample="">Thursday 12 June: hot and humid, storms by late afternoon</h1>
+                  <h1 className="hm-headline">{today.headline}</h1>
                 </div>
               </div>
             </div>
@@ -135,7 +136,7 @@ export function HomeScreen({ situation = "normal", onNavigate }: { situation?: H
                       <span className="ds-label-caps">High</span>
                       {" "}
                       <span className="hm-fig-val">
-                        <span data-sample="">34</span>
+                        <span>{today.high}</span>
                         <span className="hm-fig-unit"> °C</span>
                       </span>
                     </div>
@@ -143,7 +144,7 @@ export function HomeScreen({ situation = "normal", onNavigate }: { situation?: H
                       <span className="ds-label-caps">Low</span>
                       {" "}
                       <span className="hm-fig-val">
-                        <span data-sample="">27</span>
+                        <span>{today.low}</span>
                         <span className="hm-fig-unit"> °C</span>
                       </span>
                     </div>
@@ -151,7 +152,7 @@ export function HomeScreen({ situation = "normal", onNavigate }: { situation?: H
                       <span className="ds-label-caps">Rain chance</span>
                       {" "}
                       <span className="hm-fig-val hm-fig-rain">
-                        <span data-sample="">70</span>
+                        <span>{today.rainChance}</span>
                         <span className="hm-fig-unit"> %</span>
                       </span>
                     </div>
@@ -159,7 +160,7 @@ export function HomeScreen({ situation = "normal", onNavigate }: { situation?: H
                       <span className="ds-label-caps">Humidity</span>
                       {" "}
                       <span className="hm-fig-val">
-                        <span data-sample="">82</span>
+                        <span>{today.humidity}</span>
                         <span className="hm-fig-unit"> %</span>
                       </span>
                     </div>
@@ -175,7 +176,7 @@ export function HomeScreen({ situation = "normal", onNavigate }: { situation?: H
                 <div className="hm-main">
                   <div className="hm-two">
                     <div>
-                      <p className="hm-dropcap" data-sample="">Carry a folding umbrella for the afternoon; storms tend to build after four and pass within the hour. Drink water before you set out, not only when you feel thirsty.</p>
+                      <p className="hm-dropcap">{today.advice}</p>
                     </div>
                     <div>
                       <div className="hm-plate">
@@ -196,7 +197,7 @@ export function HomeScreen({ situation = "normal", onNavigate }: { situation?: H
                           <path d="M12 134h196" />
                           {" "}
                         </svg>
-                        <figcaption>A storm over the Buriganga, drawn from the day's note.</figcaption>
+                        <figcaption>A storm over the Buriganga, drawn for this day's note.</figcaption>
                       </div>
                     </div>
                   </div>
@@ -211,33 +212,15 @@ export function HomeScreen({ situation = "normal", onNavigate }: { situation?: H
                 <div className="hm-main">
                   <div className="hm-rule" aria-hidden="true" />
                   <h2 className="ds-h2" style={{ margin: "0 0 calc(4px * var(--space-scale, 1))" }}>The days after</h2>
-                  <p className="ds-text ds-muted" style={{ fontFamily: "var(--font-sans)", fontSize: "15px", margin: "0 0 calc(16px * var(--space-scale, 1))" }}>The next five days in Dhaka, written as a short list. A wet week, on the whole.</p>
+                  <p className="ds-text ds-muted" style={{ fontFamily: "var(--font-sans)", fontSize: "15px", margin: "0 0 calc(16px * var(--space-scale, 1))" }}>The next five days in Dhaka, written as a short list. {weekSummary}</p>
                   <div className="hm-week">
-                    <div className="hm-week-row">
-                      <div className="hm-week-day" data-sample="">Friday<small>13 June</small></div>
-                      <div className="hm-week-words" data-sample="">Heavy showers, clearing by evening</div>
-                      <div className="hm-week-temp" data-sample="">33° <span>/ 26°</span></div>
-                    </div>
-                    <div className="hm-week-row">
-                      <div className="hm-week-day" data-sample="">Saturday<small>14 June</small></div>
-                      <div className="hm-week-words" data-sample="">Overcast, a thunderstorm after lunch</div>
-                      <div className="hm-week-temp" data-sample="">32° <span>/ 26°</span></div>
-                    </div>
-                    <div className="hm-week-row">
-                      <div className="hm-week-day" data-sample="">Sunday<small>15 June</small></div>
-                      <div className="hm-week-words" data-sample="">Steady rain through the morning</div>
-                      <div className="hm-week-temp" data-sample="">31° <span>/ 25°</span></div>
-                    </div>
-                    <div className="hm-week-row">
-                      <div className="hm-week-day" data-sample="">Monday<small>16 June</small></div>
-                      <div className="hm-week-words" data-sample="">Hot and hazy, light winds</div>
-                      <div className="hm-week-temp" data-sample="">35° <span>/ 27°</span></div>
-                    </div>
-                    <div className="hm-week-row">
-                      <div className="hm-week-day" data-sample="">Tuesday<small>17 June</small></div>
-                      <div className="hm-week-words" data-sample="">Cloud building, rain by night</div>
-                      <div className="hm-week-temp" data-sample="">33° <span>/ 26°</span></div>
-                    </div>
+                    {weekAhead.map((day) => (
+                      <div className="hm-week-row" key={day.day}>
+                        <div className="hm-week-day">{day.day}<small>{day.date}</small></div>
+                        <div className="hm-week-words">{day.words}</div>
+                        <div className="hm-week-temp">{day.high}° <span>/ {day.low}°</span></div>
+                      </div>
+                    ))}
                   </div>
                   <a href="/week-ahead" className="hm-more" data-goto="week-ahead" onClick={goTo("/week-ahead")}>Week ahead</a>
                 </div>

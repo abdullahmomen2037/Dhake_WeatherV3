@@ -4,6 +4,7 @@
 // then `git diff` shows what to carry over.
 import type { MouseEvent } from "react";
 import "./FooterPart.css";
+import { site } from "../../content/weather";
 
 export function FooterPart({ onNavigate }: { onNavigate?: (path: string) => void }) {
   const goTo = (path: string) => (event: MouseEvent) => {
@@ -28,7 +29,7 @@ export function FooterPart({ onNavigate }: { onNavigate?: (path: string) => void
               <a href="/contact" data-goto="contact" onClick={goTo("/contact")}>Contact</a>
             </nav>
           </div>
-          <div className="wt-foot-mail">Questions or a correction:<br /> <a href="#">hello@dhakaweather.example</a></div>
+          <div className="wt-foot-mail">Questions or a correction:<br /> <a href={`mailto:${site.email}`}>{site.email}</a></div>
         </div>
         <div className="ds-bar wt-foot-switch">
           <div className="ds-theme-switch" role="group" aria-label="Colour mode">
