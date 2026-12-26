@@ -4,7 +4,6 @@
   .hm-mast-row { display: flex; align-items: center; justify-content: center; position: relative; gap: calc(16px * var(--space-scale, 1)); padding: calc(8px * var(--space-scale, 1)) 0 calc(16px * var(--space-scale, 1)); }
   .hm-mast-brand { font-family: var(--font-heading); font-size: clamp(30px, 5vw, 46px); line-height: 1.05; letter-spacing: -0.02em; color: hsl(var(--foreground)); text-decoration: none; text-align: center; }
   .hm-mast-brand em { font-style: italic; color: hsl(var(--primary-text)); }
-  .hm-switches { position: absolute; right: 0; top: 50%; transform: translateY(-50%); }
   .hm-double-rule { border-top: 1px solid hsl(var(--foreground)); border-bottom: 1px solid hsl(var(--foreground)); height: 4px; }
   .hm-nav { display: flex; justify-content: center; gap: calc(32px * var(--space-scale, 1)); padding: calc(16px * var(--space-scale, 1)) 0; font-variant: small-caps; letter-spacing: 0.12em; font-size: 14px; flex-wrap: wrap; }
   .hm-nav a { color: hsl(var(--muted-foreground)); text-decoration: none; padding: 12px 4px; min-height: 40px; display: inline-flex; align-items: center; border-bottom: 1px solid transparent; }
@@ -86,7 +85,6 @@
     .hm-two { grid-template-columns: 1fr; }
     .hm-two > div + div { border-left: 0; padding-left: 0; border-top: 1px solid hsl(var(--border)); padding-top: calc(16px * var(--space-scale, 1)); margin-top: calc(16px * var(--space-scale, 1)); }
     .hm-figures { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: calc(24px * var(--space-scale, 1)) calc(16px * var(--space-scale, 1)); }
-    .hm-switches { position: static; transform: none; margin-top: calc(8px * var(--space-scale, 1)); }
     .hm-mast-row { flex-direction: column; }
   }
   @media (max-width: 560px) {
@@ -99,86 +97,79 @@
   <div class="ds-page hm-masthead" data-eid="e2">
     <div class="hm-mast-row" data-eid="e3">
       <a class="hm-mast-brand" data-goto="home" data-eid="e4"><em data-eid="e5">Dhaka</em> Weather</a>
-      <div class="hm-switches" data-eid="e6">
-        <div class="ds-theme-switch" role="group" aria-label="Colour mode" data-eid="e7">
-          <button class="ds-active" aria-label="Light" data-eid="e8"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
-          <button aria-label="Dark" data-eid="e9"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
-          <button aria-label="Auto" data-eid="e10"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="8"/><path d="M12 4v16" /><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor"/></svg></button>
-        </div>
-      </div>
     </div>
-    <div class="hm-double-rule" aria-hidden="true" data-eid="e11"></div>
-    <nav class="hm-nav" aria-label="Pages" data-eid="e12">
-      <a data-goto="home" aria-current="page" data-eid="e13">Home</a>
-      <a data-goto="week-ahead" data-eid="e14">Week ahead</a>
-      <a data-goto="about" data-eid="e15">About Dhaka's weather</a>
-      <a data-goto="contact" data-eid="e16">Contact</a>
+    <div class="hm-double-rule" aria-hidden="true" data-eid="e6"></div>
+    <nav class="hm-nav" aria-label="Pages" data-eid="e7">
+      <a data-goto="home" aria-current="page" data-eid="e8">Home</a>
+      <a data-goto="week-ahead" data-eid="e9">Week ahead</a>
+      <a data-goto="about" data-eid="e10">About Dhaka's weather</a>
+      <a data-goto="contact" data-eid="e11">Contact</a>
     </nav>
-    <div class="hm-double-rule" aria-hidden="true" data-eid="e17"></div>
+    <div class="hm-double-rule" aria-hidden="true" data-eid="e12"></div>
   </div>
 
   <div data-eid="content">
-  <div class="ds-page" style="padding-bottom: 0" data-eid="e18">
-    <div class="hm-rubric" data-eid="e19">
-      <span class="hm-issue" data-sample data-eid="e20">Issue no. 142</span>
-      <span class="ds-label-caps" data-sample data-eid="e21">Written Thursday 12 June</span>
-      <span class="ds-spacer" style="flex: 1" data-eid="e22"></span>
-      <span class="ds-label-caps" data-eid="e23">Dhaka, Bangladesh · 23.81° N, 90.41° E</span>
+  <div class="ds-page" style="padding-bottom: 0" data-eid="e13">
+    <div class="hm-rubric" data-eid="e14">
+      <span class="hm-issue" data-sample data-eid="e15">Issue no. 142</span>
+      <span class="ds-label-caps" data-sample data-eid="e16">Written Thursday 12 June</span>
+      <span class="ds-spacer" style="flex: 1" data-eid="e17"></span>
+      <span class="ds-label-caps" data-eid="e18">Dhaka, Bangladesh · 23.81° N, 90.41° E</span>
     </div>
   </div>
 
-  <div class="ds-page" style="padding-bottom: 0" data-eid="e24">
-    <div class="hm-grid" data-eid="e25">
-      <div class="hm-hang" data-eid="e26">
-        <span class="ds-label-caps" data-eid="e27">Today</span>
+  <div class="ds-page" style="padding-bottom: 0" data-eid="e19">
+    <div class="hm-grid" data-eid="e20">
+      <div class="hm-hang" data-eid="e21">
+        <span class="ds-label-caps" data-eid="e22">Today</span>
       </div>
-      <div class="hm-main" data-eid="e28">
-        <h1 class="hm-headline" data-sample data-eid="e29">Thursday 12 June: hot and humid, storms by late afternoon</h1>
+      <div class="hm-main" data-eid="e23">
+        <h1 class="hm-headline" data-sample data-eid="e24">Thursday 12 June: hot and humid, storms by late afternoon</h1>
       </div>
     </div>
   </div>
 
-  <div class="ds-page" style="padding-bottom: 0" data-eid="e30">
-    <div class="hm-grid hm-section" style="padding-top: calc(24px * var(--space-scale, 1))" data-eid="e31">
-      <div class="hm-hang" data-eid="e32">
-        <span class="hm-hang-label" data-eid="e33">The figures</span>
-        <p class="hm-note" data-eid="e34">One high, one low, the rain chance and the humidity, as written for this day.</p>
+  <div class="ds-page" style="padding-bottom: 0" data-eid="e25">
+    <div class="hm-grid hm-section" style="padding-top: calc(24px * var(--space-scale, 1))" data-eid="e26">
+      <div class="hm-hang" data-eid="e27">
+        <span class="hm-hang-label" data-eid="e28">The figures</span>
+        <p class="hm-note" data-eid="e29">One high, one low, the rain chance and the humidity, as written for this day.</p>
       </div>
-      <div class="hm-main" data-eid="e35">
-        <div class="hm-figures" data-eid="e36">
+      <div class="hm-main" data-eid="e30">
+        <div class="hm-figures" data-eid="e31">
+          <div class="hm-fig" data-eid="e32">
+            <span class="ds-label-caps" data-eid="e33">High</span>
+            <span class="hm-fig-val" data-eid="e34"><span data-sample data-eid="e35">34</span><span class="hm-fig-unit" data-eid="e36"> °C</span></span>
+          </div>
           <div class="hm-fig" data-eid="e37">
-            <span class="ds-label-caps" data-eid="e38">High</span>
-            <span class="hm-fig-val" data-eid="e39"><span data-sample data-eid="e40">34</span><span class="hm-fig-unit" data-eid="e41"> °C</span></span>
+            <span class="ds-label-caps" data-eid="e38">Low</span>
+            <span class="hm-fig-val" data-eid="e39"><span data-sample data-eid="e40">27</span><span class="hm-fig-unit" data-eid="e41"> °C</span></span>
           </div>
           <div class="hm-fig" data-eid="e42">
-            <span class="ds-label-caps" data-eid="e43">Low</span>
-            <span class="hm-fig-val" data-eid="e44"><span data-sample data-eid="e45">27</span><span class="hm-fig-unit" data-eid="e46"> °C</span></span>
+            <span class="ds-label-caps" data-eid="e43">Rain chance</span>
+            <span class="hm-fig-val hm-fig-rain" data-eid="e44"><span data-sample data-eid="e45">70</span><span class="hm-fig-unit" data-eid="e46"> %</span></span>
           </div>
           <div class="hm-fig" data-eid="e47">
-            <span class="ds-label-caps" data-eid="e48">Rain chance</span>
-            <span class="hm-fig-val hm-fig-rain" data-eid="e49"><span data-sample data-eid="e50">70</span><span class="hm-fig-unit" data-eid="e51"> %</span></span>
-          </div>
-          <div class="hm-fig" data-eid="e52">
-            <span class="ds-label-caps" data-eid="e53">Humidity</span>
-            <span class="hm-fig-val" data-eid="e54"><span data-sample data-eid="e55">82</span><span class="hm-fig-unit" data-eid="e56"> %</span></span>
+            <span class="ds-label-caps" data-eid="e48">Humidity</span>
+            <span class="hm-fig-val" data-eid="e49"><span data-sample data-eid="e50">82</span><span class="hm-fig-unit" data-eid="e51"> %</span></span>
           </div>
         </div>
       </div>
     </div>
   </div>
 
-  <div class="ds-page" style="padding-bottom: 0" data-eid="e57">
-    <div class="hm-grid hm-section" data-eid="e58">
-      <div class="hm-hang" data-eid="e59">
-        <span class="hm-hang-label" data-eid="e60">What to plan for</span>
+  <div class="ds-page" style="padding-bottom: 0" data-eid="e52">
+    <div class="hm-grid hm-section" data-eid="e53">
+      <div class="hm-hang" data-eid="e54">
+        <span class="hm-hang-label" data-eid="e55">What to plan for</span>
       </div>
-      <div class="hm-main" data-eid="e61">
-        <div class="hm-two" data-eid="e62">
-          <div data-eid="e63">
-            <p class="hm-dropcap" data-sample data-eid="e64">Carry a folding umbrella for the afternoon; storms tend to build after four and pass within the hour. Drink water before you set out, not only when you feel thirsty.</p>
+      <div class="hm-main" data-eid="e56">
+        <div class="hm-two" data-eid="e57">
+          <div data-eid="e58">
+            <p class="hm-dropcap" data-sample data-eid="e59">Carry a folding umbrella for the afternoon; storms tend to build after four and pass within the hour. Drink water before you set out, not only when you feel thirsty.</p>
           </div>
-          <div data-eid="e65">
-            <div class="hm-plate" data-eid="e66">
+          <div data-eid="e60">
+            <div class="hm-plate" data-eid="e61">
               <svg viewBox="0 0 220 150" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true">
                 <circle cx="162" cy="44" r="20"/>
                 <path d="M162 12v10M162 66v10M130 44h10M184 44h10M139 21l7 7M178 60l7 7M139 67l7-7M178 28l7-7"/>
@@ -188,7 +179,7 @@
                 <path d="M118 108v8a6 6 0 0 1-12 0M132 108v10a6 6 0 0 1-12 0"/>
                 <path d="M12 134h196"/>
               </svg>
-              <figcaption data-eid="e67">A storm over the Buriganga, drawn from the day's note.</figcaption>
+              <figcaption data-eid="e62">A storm over the Buriganga, drawn from the day's note.</figcaption>
             </div>
           </div>
         </div>
@@ -196,124 +187,124 @@
     </div>
   </div>
 
-  <div class="ds-page" style="padding-bottom: 0" data-eid="e68">
-    <div class="hm-grid hm-section" data-eid="e69">
-      <div class="hm-hang" data-eid="e70">
-        <span class="hm-hang-label" data-eid="e71">Also in this issue</span>
+  <div class="ds-page" style="padding-bottom: 0" data-eid="e63">
+    <div class="hm-grid hm-section" data-eid="e64">
+      <div class="hm-hang" data-eid="e65">
+        <span class="hm-hang-label" data-eid="e66">Also in this issue</span>
       </div>
-      <div class="hm-main" data-eid="e72">
-        <div class="hm-rule" aria-hidden="true" data-eid="e73"></div>
-        <h2 class="ds-h2" style="margin: 0 0 calc(4px * var(--space-scale, 1))" data-eid="e74">The days after</h2>
-        <p class="ds-text ds-muted" style="font-family: var(--font-sans); font-size: 15px; margin: 0 0 calc(16px * var(--space-scale, 1))" data-eid="e75">The next five days in Dhaka, written as a short list. A wet week, on the whole.</p>
-        <div class="hm-week" data-eid="e76">
-          <div class="hm-week-row" data-eid="e77">
-            <div class="hm-week-day" data-sample data-eid="e78">Friday<small data-eid="e79">13 June</small></div>
-            <div class="hm-week-words" data-sample data-eid="e80">Heavy showers, clearing by evening</div>
-            <div class="hm-week-temp" data-sample data-eid="e81">33° <span data-eid="e82">/ 26°</span></div>
+      <div class="hm-main" data-eid="e67">
+        <div class="hm-rule" aria-hidden="true" data-eid="e68"></div>
+        <h2 class="ds-h2" style="margin: 0 0 calc(4px * var(--space-scale, 1))" data-eid="e69">The days after</h2>
+        <p class="ds-text ds-muted" style="font-family: var(--font-sans); font-size: 15px; margin: 0 0 calc(16px * var(--space-scale, 1))" data-eid="e70">The next five days in Dhaka, written as a short list. A wet week, on the whole.</p>
+        <div class="hm-week" data-eid="e71">
+          <div class="hm-week-row" data-eid="e72">
+            <div class="hm-week-day" data-sample data-eid="e73">Friday<small data-eid="e74">13 June</small></div>
+            <div class="hm-week-words" data-sample data-eid="e75">Heavy showers, clearing by evening</div>
+            <div class="hm-week-temp" data-sample data-eid="e76">33° <span data-eid="e77">/ 26°</span></div>
           </div>
-          <div class="hm-week-row" data-eid="e83">
-            <div class="hm-week-day" data-sample data-eid="e84">Saturday<small data-eid="e85">14 June</small></div>
-            <div class="hm-week-words" data-sample data-eid="e86">Overcast, a thunderstorm after lunch</div>
-            <div class="hm-week-temp" data-sample data-eid="e87">32° <span data-eid="e88">/ 26°</span></div>
+          <div class="hm-week-row" data-eid="e78">
+            <div class="hm-week-day" data-sample data-eid="e79">Saturday<small data-eid="e80">14 June</small></div>
+            <div class="hm-week-words" data-sample data-eid="e81">Overcast, a thunderstorm after lunch</div>
+            <div class="hm-week-temp" data-sample data-eid="e82">32° <span data-eid="e83">/ 26°</span></div>
           </div>
-          <div class="hm-week-row" data-eid="e89">
-            <div class="hm-week-day" data-sample data-eid="e90">Sunday<small data-eid="e91">15 June</small></div>
-            <div class="hm-week-words" data-sample data-eid="e92">Steady rain through the morning</div>
-            <div class="hm-week-temp" data-sample data-eid="e93">31° <span data-eid="e94">/ 25°</span></div>
+          <div class="hm-week-row" data-eid="e84">
+            <div class="hm-week-day" data-sample data-eid="e85">Sunday<small data-eid="e86">15 June</small></div>
+            <div class="hm-week-words" data-sample data-eid="e87">Steady rain through the morning</div>
+            <div class="hm-week-temp" data-sample data-eid="e88">31° <span data-eid="e89">/ 25°</span></div>
           </div>
-          <div class="hm-week-row" data-eid="e95">
-            <div class="hm-week-day" data-sample data-eid="e96">Monday<small data-eid="e97">16 June</small></div>
-            <div class="hm-week-words" data-sample data-eid="e98">Hot and hazy, light winds</div>
-            <div class="hm-week-temp" data-sample data-eid="e99">35° <span data-eid="e100">/ 27°</span></div>
+          <div class="hm-week-row" data-eid="e90">
+            <div class="hm-week-day" data-sample data-eid="e91">Monday<small data-eid="e92">16 June</small></div>
+            <div class="hm-week-words" data-sample data-eid="e93">Hot and hazy, light winds</div>
+            <div class="hm-week-temp" data-sample data-eid="e94">35° <span data-eid="e95">/ 27°</span></div>
           </div>
-          <div class="hm-week-row" data-eid="e101">
-            <div class="hm-week-day" data-sample data-eid="e102">Tuesday<small data-eid="e103">17 June</small></div>
-            <div class="hm-week-words" data-sample data-eid="e104">Cloud building, rain by night</div>
-            <div class="hm-week-temp" data-sample data-eid="e105">33° <span data-eid="e106">/ 26°</span></div>
+          <div class="hm-week-row" data-eid="e96">
+            <div class="hm-week-day" data-sample data-eid="e97">Tuesday<small data-eid="e98">17 June</small></div>
+            <div class="hm-week-words" data-sample data-eid="e99">Cloud building, rain by night</div>
+            <div class="hm-week-temp" data-sample data-eid="e100">33° <span data-eid="e101">/ 26°</span></div>
           </div>
         </div>
-        <a class="hm-more" data-goto="week-ahead" data-eid="e107">Week ahead</a>
+        <a class="hm-more" data-goto="week-ahead" data-eid="e102">Week ahead</a>
       </div>
     </div>
   </div>
 
-  <div class="ds-page" style="padding-bottom: 0" data-eid="e108">
-    <div class="hm-grid hm-section" data-eid="e109">
-      <div class="hm-hang" data-eid="e110">
-        <span class="hm-hang-label" data-eid="e111">Elsewhere</span>
+  <div class="ds-page" style="padding-bottom: 0" data-eid="e103">
+    <div class="hm-grid hm-section" data-eid="e104">
+      <div class="hm-hang" data-eid="e105">
+        <span class="hm-hang-label" data-eid="e106">Elsewhere</span>
       </div>
-      <div class="hm-main" data-eid="e112">
-        <div class="hm-two" data-eid="e113">
-          <div class="hm-aside" data-eid="e114">
-            <h2 data-eid="e115">About Dhaka's weather</h2>
-            <p data-eid="e116">Dhaka is hot, wet and never cold for long. Three seasons, what each means for a visitor, and what to carry.</p>
-            <a data-goto="about" data-eid="e117">About Dhaka's weather</a>
+      <div class="hm-main" data-eid="e107">
+        <div class="hm-two" data-eid="e108">
+          <div class="hm-aside" data-eid="e109">
+            <h2 data-eid="e110">About Dhaka's weather</h2>
+            <p data-eid="e111">Dhaka is hot, wet and never cold for long. Three seasons, what each means for a visitor, and what to carry.</p>
+            <a data-goto="about" data-eid="e112">About Dhaka's weather</a>
           </div>
-          <div class="hm-aside" data-eid="e118">
-            <h2 data-eid="e119">Contact</h2>
-            <p data-eid="e120">A correction to the words above, or a question about the city? Write to the editors and we will read it.</p>
-            <a data-goto="contact" data-eid="e121">Contact</a>
+          <div class="hm-aside" data-eid="e113">
+            <h2 data-eid="e114">Contact</h2>
+            <p data-eid="e115">A correction to the words above, or a question about the city? Write to the editors and we will read it.</p>
+            <a data-goto="contact" data-eid="e116">Contact</a>
           </div>
         </div>
       </div>
     </div>
   </div>
 
-  <div class="ds-page" style="padding-bottom: 0" data-eid="e122">
-    <div class="hm-grid hm-closing" data-eid="e123">
-      <div class="hm-hang" data-eid="e124">
-        <span class="hm-hang-label" data-eid="e125">Updated by hand</span>
+  <div class="ds-page" style="padding-bottom: 0" data-eid="e117">
+    <div class="hm-grid hm-closing" data-eid="e118">
+      <div class="hm-hang" data-eid="e119">
+        <span class="hm-hang-label" data-eid="e120">Updated by hand</span>
       </div>
-      <div class="hm-main" data-eid="e126">
-        <h2 data-eid="e127">The page keeps showing the last day written until the owner asks for an update.</h2>
-        <p data-eid="e128">These words and figures are written into the page, not pulled from a live weather feed. If something looks out of date, tell the editors.</p>
-        <div class="hm-btn-row" data-eid="e129">
-          <button class="ds-btn" data-goto="contact" data-eid="e130">Contact</button>
-          <button class="ds-btn ds-btn-secondary" data-goto="week-ahead" data-eid="e131">Week ahead</button>
+      <div class="hm-main" data-eid="e121">
+        <h2 data-eid="e122">The page keeps showing the last day written until the owner asks for an update.</h2>
+        <p data-eid="e123">These words and figures are written into the page, not pulled from a live weather feed. If something looks out of date, tell the editors.</p>
+        <div class="hm-btn-row" data-eid="e124">
+          <button class="ds-btn" data-goto="contact" data-eid="e125">Contact</button>
+          <button class="ds-btn ds-btn-secondary" data-goto="week-ahead" data-eid="e126">Week ahead</button>
         </div>
       </div>
     </div>
   </div>
   </div>
 
-  <div class="ds-page hm-foot" style="padding-bottom: 0" data-eid="e132">
-    <div data-part="footer" data-eid="e133"></div>
+  <div class="ds-page hm-foot" style="padding-bottom: 0" data-eid="e127">
+    <div data-part="footer" data-eid="e128"></div>
   </div>
 
-  <section data-state="empty" hidden data-replaces="content" data-eid="e134">
-    <div class="ds-page" style="padding-bottom: 0" data-eid="e135">
-      <div class="ds-page-head" data-eid="e136">
-        <div data-eid="e137">
-          <span class="ds-label-caps" data-eid="e138">Today</span>
-          <h1 class="ds-h1" style="margin-top: 8px" data-eid="e139">Home</h1>
-          <p class="ds-text ds-muted" data-eid="e140">Today's Dhaka weather will appear here.</p>
+  <section data-state="empty" hidden data-replaces="content" data-eid="e129">
+    <div class="ds-page" style="padding-bottom: 0" data-eid="e130">
+      <div class="ds-page-head" data-eid="e131">
+        <div data-eid="e132">
+          <span class="ds-label-caps" data-eid="e133">Today</span>
+          <h1 class="ds-h1" style="margin-top: 8px" data-eid="e134">Home</h1>
+          <p class="ds-text ds-muted" data-eid="e135">Today's Dhaka weather will appear here.</p>
         </div>
       </div>
     </div>
-    <div class="ds-page ds-section" data-eid="e141">
-      <div class="ds-empty" data-eid="e142">
-        <div class="ds-empty-icon" data-eid="e143">
+    <div class="ds-page ds-section" data-eid="e136">
+      <div class="ds-empty" data-eid="e137">
+        <div class="ds-empty-icon" data-eid="e138">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.75"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
         </div>
-        <h2 class="ds-h3" data-eid="e144">No forecast written yet</h2>
-        <p class="ds-text ds-muted" data-eid="e145">The day and date, the weather line and the figures are written in when the owner updates the page. Until then, the Week ahead page shows what was last written.</p>
-        <a class="ds-btn" data-goto="week-ahead" data-eid="e146">Week ahead</a>
+        <h2 class="ds-h3" data-eid="e139">No forecast written yet</h2>
+        <p class="ds-text ds-muted" data-eid="e140">The day and date, the weather line and the figures are written in when the owner updates the page. Until then, the Week ahead page shows what was last written.</p>
+        <a class="ds-btn" data-goto="week-ahead" data-eid="e141">Week ahead</a>
       </div>
     </div>
   </section>
 
-  <section data-state="error" hidden data-replaces="content" data-eid="e147">
-    <div class="ds-page" style="padding-bottom: 0" data-eid="e148">
-      <div class="ds-page-head" data-eid="e149">
-        <div data-eid="e150">
-          <span class="ds-label-caps" data-eid="e151">Today</span>
-          <h1 class="ds-h1" style="margin-top: 8px" data-eid="e152">Home</h1>
-          <p class="ds-text ds-muted" data-eid="e153">Today's Dhaka weather could not be loaded.</p>
+  <section data-state="error" hidden data-replaces="content" data-eid="e142">
+    <div class="ds-page" style="padding-bottom: 0" data-eid="e143">
+      <div class="ds-page-head" data-eid="e144">
+        <div data-eid="e145">
+          <span class="ds-label-caps" data-eid="e146">Today</span>
+          <h1 class="ds-h1" style="margin-top: 8px" data-eid="e147">Home</h1>
+          <p class="ds-text ds-muted" data-eid="e148">Today's Dhaka weather could not be loaded.</p>
         </div>
       </div>
     </div>
-    <div class="ds-page ds-section" data-eid="e154">
-      <div class="ds-notice ds-notice-danger" data-eid="e155">The page could not be loaded. Check your connection and try again.</div>
+    <div class="ds-page ds-section" data-eid="e149">
+      <div class="ds-notice ds-notice-danger" data-eid="e150">The page could not be loaded. Check your connection and try again.</div>
     </div>
   </section>
 </main>
