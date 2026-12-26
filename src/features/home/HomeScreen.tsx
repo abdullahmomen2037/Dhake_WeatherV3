@@ -21,7 +21,7 @@ export function HomeScreen({ situation = "normal", onNavigate }: { situation?: H
       <main data-screen="home">
         <div className="ds-page hm-masthead">
           <div className="hm-mast-row">
-            <a href="/" className="hm-mast-brand" data-goto="home" onClick={goTo("/")}><em>Dhaka</em> Weather</a>
+            <a href="/" className="hm-mast-brand" data-goto="home" onClick={goTo("/")}><em>Dhaka</em> Weather Upate</a>
             <div className="hm-switches">
               <div className="ds-theme-switch" role="group" aria-label="Colour mode">
                 <button className="ds-active" aria-label="Light">

@@ -1,1 +1,5 @@
 {"type":"step_started","step":"T05"}
+{"type":"check_verified","check":"WT-01 AC3","by":"ran","how":"studio-check / printed PASS see \"Dhaka Weather Upate\" and PASS count .hm-mast-brand = 1"}
+{"type":"check_verified","check":"WT-01 AC1","by":"ran","how":"studio-check / printed PASS see \"Issue no. 142\" and PASS see \"High\" (day, figures present)"}
+{"type":"check_verified","check":"WT-01 AC2","by":"ran","how":"studio-check / printed PASS click \"Week ahead\""}
+{"type":"step_done","step":"T05"}
